@@ -1,2 +1,33 @@
 # Permissions
 
+### Checks
+
+
+### Command
+`nocheatplus.command.commands` Can view all NC+ commands with _/ncp commands_  
+`nocheatplus.command.exempt` Can exempt players from checks with _/ncp exempt_  
+`nocheatplus.command.exemptions` Can list all check exemptions of a player with _/ncp exemptions_  
+`nocheatplus.command.info` Can view check violations of a player with _/ncp info_  
+`nocheatplus.command.inspect` Can retrieve player status data with _/ncp inspect_  
+`nocheatplus.command.lag` Can view server lag spikes with _/ncp lag_  
+`nocheatplus.command.notify` Can toggle on/off in-game hack notifications (includes `nocheatplus.notifypermission`) with _/ncp notify_  
+`nocheatplus.command.reload` Can reload NC+ to re-read configurations and permissions with _/ncp reload_  
+`nocheatplus.command.removeplayer` Can remove a players violation history with _/ncp removeplayer_  
+`nocheatplus.command.unexempt` Can unexempt a player from checks with _/ncp unexempt_  
+`nocheatplus.command.version` Can view the version information with _/ncp version_  
+
+#### Auxiliary Commands
+`nocheatplus.command.ban` Can ban players with _/ncp ban_  
+`nocheatplus.command.delay` Can delay command execution with _/ncp delay_  
+`nocheatplus.command.kick` Can kick players with _/ncp kick_  
+`nocheatplus.command.kicklist` Can view all players that have been temp-kicked with _/ncp kicklist_  
+`nocheatplus.command.tell` Can send private messages to players using _/ncp tell_  
+`nocheatplus.command.tempkick` Can temporary kick players with _/ncp tempkick_  
+`nocheatplus.command.unkick` Can remove temporary kicked players with _/ncp unkick_
+
+### Bypass
+`nocheatplus.bypass.denylogin` Exempts from login denial
+
+### Miscellaneous Permissions
+`nocheat.admin` Gives access to all [NoCheatPlus commands](https://github.com/MyPictures/NoCheatPlus/wiki/Commands) including Auxiliary ones  
+`nocheatplus.notify` Will receive hack notifications over in-game chat
