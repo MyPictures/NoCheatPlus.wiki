@@ -1,0 +1,4 @@
+**WrongBlock:** This check enforces that the player can only break blocks that he has interacted with before. It might lead to some false positives for instantly breakable materials involved, but usually high vls should be difficult to reach with normal clients.\\
+|**Config**|**Description**|**Default**|
+|**active**|Should this check be active?|true|
+|**level**|Accumulated value after which to trigger a violation.|10|
