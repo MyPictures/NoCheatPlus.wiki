@@ -23,8 +23,8 @@
 `nocheatplus.command.kick` Can kick players with _/ncp kick_  
 `nocheatplus.command.kicklist` Can view all players that have been temp-kicked with _/ncp kicklist_  
 `nocheatplus.command.tell` Can send private messages to players using _/ncp tell_  
-`nocheatplus.command.tempkick` Can temporary kick players with _/ncp tempkick_  
-`nocheatplus.command.unkick` Can remove temporary kicked players with _/ncp unkick_
+`nocheatplus.command.denylogin` Can temporary kick players with _/ncp denylogin_  
+`nocheatplus.command.allowlogin` Can remove temporary kicked players with _/ncp allowlogin_
 
 ### Bypass
 `nocheatplus.bypass.denylogin` Exempts from login denial
