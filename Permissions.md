@@ -1,7 +1,11 @@
 # Permissions
 
 ### Checks
+`nocheatplus.checks` Will be exempted from all checks
+`nocheatplus.checks.<Check category here>` Exempts from all checks of a given check category
 
+#### Blockbreak
+`nocheatplus.checks.blockbreak.break.liquid` Is allowed to break water/lava 
 
 ### Command
 `nocheatplus.command.commands` Can view all NC+ commands with _/ncp commands_  
@@ -29,6 +33,7 @@
 ### Bypass
 `nocheatplus.bypass.denylogin` Exempts from login denial
 
-### Miscellaneous Permissions
+### Miscellaneous and parent permissions
+
 `nocheat.admin` Gives access to all [NoCheatPlus commands](https://github.com/MyPictures/NoCheatPlus/wiki/Commands) including Auxiliary ones  
 `nocheatplus.notify` Will receive hack notifications over in-game chat
