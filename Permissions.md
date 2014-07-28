@@ -10,6 +10,7 @@
 `nocheatplus.command.info` Can view check violations of a player with _/ncp info_  
 `nocheatplus.command.inspect` Can retrieve player status data with _/ncp inspect_  
 `nocheatplus.command.lag` Can view server lag spikes with _/ncp lag_  
+`nocheatplus.command.log` Can access internal debug data with _/ncp log_
 `nocheatplus.command.notify` Can toggle on/off in-game hack notifications (includes `nocheatplus.notifypermission`) with _/ncp notify_  
 `nocheatplus.command.reload` Can reload NC+ to re-read configurations and permissions with _/ncp reload_  
 `nocheatplus.command.removeplayer` Can remove a players violation history with _/ncp removeplayer_  
