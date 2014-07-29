@@ -1,7 +1,7 @@
 # Permissions
 
 ### Checks
-`nocheatplus.checks` Will be exempted from all checks
+`nocheatplus.checks` Will be exempted from all checks  
 `nocheatplus.checks.<Check category here>` Exempts from all checks of a given check category
 
 #### Blockbreak
