@@ -1,1 +1,1 @@
-Custom footer 
+[Home](https://github.com/NoCheatPlus/NoCheatPlus) | [Permissions](INVALID LINK) |  [Commands](INVALID LINK) | [Checks](INVALID LINK)
