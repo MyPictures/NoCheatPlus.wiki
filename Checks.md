@@ -18,7 +18,7 @@
 * WrongBlock
 
 ### Blockinteract
-* Direction
+* [Direction](Direction)
 * Reach
 * Speed
 * Visible
@@ -26,7 +26,7 @@
 ### Blockplace
 * Against
 * AutoSign
-* Direction
+* [Direction](Direction)
 * Fastplace
 * Reach
 * NoSwing
