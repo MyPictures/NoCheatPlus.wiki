@@ -6,5 +6,5 @@ Blockinteract_Direction
 Blockplace_Direction  
 
 **Relations**  
-[Active](./Checks/Global)  
+[Active](Global)  
 [Actions](#LinkHere)  
