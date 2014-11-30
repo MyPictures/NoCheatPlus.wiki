@@ -25,4 +25,4 @@ Just a simple on/off switch for most checks.
 
 
 **References**  
-[Strings](#Strings)
+[Strings](Strings)
