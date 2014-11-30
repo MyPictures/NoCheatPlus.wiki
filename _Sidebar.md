@@ -7,11 +7,11 @@
 
 **Checks**
 * [Blockbreak](Checks#blockbreak)
-* Blockinteract
-* Blockplace
-* Chat
-* Combined
-* Fight
-* Inventory
-* Moving
-* Net
+* [BlockInteract](Checks#blockinteract)
+* [Blockplace](Checks#blockplace)
+* [Chat](Checks#chat)
+* [Combined](Checks#combined)
+* [Fight](Checks#fight)
+* [Inventory](Checks#inventory)
+* [Moving](Checks#moving)
+* [Net](Checks#net)
