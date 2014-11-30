@@ -1,7 +1,7 @@
 ## Index
-[*Blockbreak](#blockbreak)
-[*Blockinteract](#blockinteract)
-[*Blockplace](#blockplace)
+[* Blockbreak](#blockbreak)
+[* Blockinteract](#blockinteract)
+[* Blockplace](#blockplace)
 [*Chat](#chat)
 [*Combined](#combined)
 [*Fight](#fight)
