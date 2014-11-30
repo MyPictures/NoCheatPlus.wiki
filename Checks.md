@@ -5,3 +5,74 @@
 * NoSwing
 * Reach
 * WrongBlock
+
+### Blockinteract
+* Direction
+* Reach
+* Speed
+* Visible
+
+### Blockinteract
+* Against
+* AutoSign
+* Direction
+* Fastplace
+* Reach
+* NoSwing
+* Speed
+
+### Chat
+* Color
+* Commands
+* Captcha
+* Text
+* Warning
+* Relog
+* Logins
+
+### Combined
+* Bedleave
+* Enderpearl
+* Improbable
+* Invulnerable
+* Munchhausen
+* Yawrate
+
+### Fight
+* General
+* Yawrate
+* Angle
+* Critical
+* Direction
+* Fastheal
+* Godmode
+* Knockback
+* Noswing
+* Reach
+* Selfhit
+* Speed
+
+### Inventory
+* Drop
+* Fastclick
+* Instabow
+* Instaeat
+* Fastconsume
+* Items
+* Open
+
+### Moving
+* General
+* Creativefly
+* Morepackets
+* Morepacketsvehicle
+* Nofall
+* Passable
+* SurvivalFly
+* Trace
+* Vehicles
+* Velocity
+
+### Net
+* Flyingfrequency
+* Sounddistance
