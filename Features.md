@@ -1,5 +1,3 @@
-# Features
-
 ## Movement
 * Prevents or limits flying
 * Prevents speeding by sending too many moves
