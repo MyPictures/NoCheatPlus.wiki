@@ -1,7 +1,0 @@
-**Frequency:** This check monitors how many blocks a player breaks within some time. There is a general buffer counting in 2 seconds by default and allowing to accumulate as many blockbreaks as fit into the time given the intervalcreative and/or intervalsurvival settings interpreted as durations. In addition it has a short term setting, also counting the blocks within the last n ticks and limiting the short term amount. This way players cannot break 20 blocks at once and then pause for a second or two.
-|**Config**|**Description**|**Default**|
-|**active**|Should this check be active?|true|
-|**intervalcreative**|The minimal interval in milliseconds between two block breaks assumed to be ok, for players in creative mode.|95|
-|**intervalsurvival**|The minimal interval in milliseconds between two block breaks assumed to be ok, for players //not// in creative mode.|45|
-|**shortterm** ticks|Number of server ticks to count for short term checking.|5|
-|**shortterm** limit|Maximal number of blocks to be allowed to break within the specified ticks.|7| ha
