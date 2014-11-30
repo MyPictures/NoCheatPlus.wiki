@@ -7,7 +7,7 @@ Just a simple on/off switch for most checks.
  
 **Notes**:
 * Remember that NoCheatPlus will still load up the check on start-up even if its set to false.  
-* Disabling a dependency for another check will turn it into a ghost (Wont do anything, like its disabled)  
+* Disabling a dependency form another check will turn it into a ghost (Wont do anything, like its disabled)  
 
 # Actions
 "Actions" is kind off the task scheduler of NoCheatPlus, here you define which actions NC+ should take at a defined violation level.  
