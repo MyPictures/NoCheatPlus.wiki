@@ -12,7 +12,7 @@
 * Speed
 * Visible
 
-### Blockinteract
+### Blockplace
 * Against
 * AutoSign
 * Direction
