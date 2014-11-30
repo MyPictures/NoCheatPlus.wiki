@@ -10,7 +10,7 @@
 [Net](#net)  
 
 ### Blockbreak
-* Direction
+* [Direction](Direction)
 * Fastbreak
 * Frequency
 * NoSwing
