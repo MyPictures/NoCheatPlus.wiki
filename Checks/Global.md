@@ -19,10 +19,20 @@ Just a simple on/off switch for most checks.
 | **cmd**       | Execute a command of Bukkit or another plugin as if it were typed into the server console by an admin. Like logging, these can be customized.|
 | **vl>X**      | Is meant to symbolize "violation level at least X". Used to define actions that will be executed only if players reached a certain violation level. Failing a check usually increases their "vl", not failing checks reduces it over time. Violation levels mean different things for different checks, e.g. they may describe moved distance beyond the limit, number of attacks above the attack limit, sent messages beyond the spam limit.|
 
-**Explanations**  
+**Template**  
 ![Action Explenation](./Checks/Ressources/ActionExplenation.gif)  
+
+**Levels**  
 ![Action Explenation](./Checks/Ressources/ActionLevels.gif)  
+Level 1: Will be executed if the violation is under 1000  
+Level 2: Will be executed if the violation is in range of 1000-1299  
+Level 3: Will be executed if the violation is 1300 and higher  
+
+Once a violation level reaches a **vl>X** limit all actions before that limit will become obsolete and wont be executed till the violation level goes down again. Now NoCheatPlus will execute the actions which are in the current level. 
+
+
 
 
 **References**  
 [Strings](Strings)
+Violation
