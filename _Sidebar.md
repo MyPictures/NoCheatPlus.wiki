@@ -13,7 +13,7 @@
 * Compatibility
 * Miscellaneous
 
-### Check
+### Checks
 * [Blockbreak](Checks#blockbreak)
 * [BlockInteract](Checks#blockinteract)
 * [Blockplace](Checks#blockplace)
