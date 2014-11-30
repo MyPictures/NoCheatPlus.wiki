@@ -9,7 +9,7 @@
 * [Moving](#moving)
 * [Net](#net)
 
-
+---
 ### Blockbreak
 * Direction
 * Fastbreak
@@ -17,6 +17,7 @@
 * NoSwing
 * Reach
 * WrongBlock
+---
 
 ### Blockinteract
 * Direction
