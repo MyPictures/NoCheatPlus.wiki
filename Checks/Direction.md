@@ -7,4 +7,4 @@ Blockplace_Direction
 
 **Relations**  
 [Active](Global#active)  
-[Actions](#LinkHere)  
+[Actions](Global#actions)  
