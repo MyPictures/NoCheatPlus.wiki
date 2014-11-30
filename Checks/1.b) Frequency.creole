@@ -4,4 +4,4 @@
 |**intervalcreative**|The minimal interval in milliseconds between two block breaks assumed to be ok, for players in creative mode.|95|
 |**intervalsurvival**|The minimal interval in milliseconds between two block breaks assumed to be ok, for players //not// in creative mode.|45|
 |**shortterm** ticks|Number of server ticks to count for short term checking.|5|
-|**shortterm** limit|Maximal number of blocks to be allowed to break within the specified ticks.|7|
+|**shortterm** limit|Maximal number of blocks to be allowed to break within the specified ticks.|7| ha
