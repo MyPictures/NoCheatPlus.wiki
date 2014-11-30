@@ -1,16 +1,13 @@
-## Index 
----
-* [Blockbreak](#blockbreak) 
-* [Blockinteract](#blockinteract)
-* [Blockplace](#blockplace)
-* [Chat](#chat)
-* [Combined](#combined)
-* [Fight](#fight)
-* [Inventory](#inventory)
-* [Moving](#moving)
-* [Net](#net)
+[Blockbreak](#blockbreak) 
+[Blockinteract](#blockinteract)
+[Blockplace](#blockplace)
+[Chat](#chat)
+[Combined](#combined)
+[Fight](#fight)
+[Inventory](#inventory)
+[Moving](#moving)
+[Net](#net)
 
----
 ### Blockbreak
 * Direction
 * Fastbreak
