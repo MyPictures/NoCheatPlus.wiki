@@ -1,5 +1,5 @@
 ## Index
-[I'm a relative reference to a repository file](../blob/master/Checks#blockbreak)
+[I'm a relative reference to a repository file](#blockbreak)
 
 
 ### Blockbreak
