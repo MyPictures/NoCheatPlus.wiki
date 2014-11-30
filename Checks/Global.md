@@ -24,7 +24,7 @@ Lets take a look at an example:
 `cancel vl>1500 log:flylong:0:5:cif cancel cmd:kickfly`  
 
 
-![](../Checks/Ressources/ActionExplenation.gif)
+![](./Checks/Ressources/ActionExplenation.gif)
 
 
 
