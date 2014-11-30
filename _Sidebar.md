@@ -1,11 +1,19 @@
 [Home](Home)  
 
-**Getting Started**
+## Getting Started
 * Installation
 * FAQ
 * [Features](Features)
 
-**Checks**
+## Configuartion
+* Multiworld  
+* Data
+* Logging
+* Protection
+* Compatibility
+* Miscellaneous
+
+### Check
 * [Blockbreak](Checks#blockbreak)
 * [BlockInteract](Checks#blockinteract)
 * [Blockplace](Checks#blockplace)
