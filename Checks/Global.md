@@ -1,7 +1,7 @@
 This page lists all the config options that apply to the most existing checks.  
 
 # Active
-Just a simple on/off switch for most checks.
+Just a simple on/off switch for most checks.  
 **True**: Enables that check  
 **False**: Disables that check  
 **Notes**: 
