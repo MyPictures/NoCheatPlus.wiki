@@ -3,5 +3,5 @@ Strings is our elegant solution to prevent insanely long actions for every check
 The template:
 ![StringsExplenation](./Checks/Ressources/StringsExplenation.gif)
 
-**Related**  
+**References**  
 [Actions](Global#actions)
