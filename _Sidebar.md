@@ -2,4 +2,4 @@
 **Getting Started**
 * Installation
 * FAQ
-* Features
+* [Features](Features)
