@@ -5,6 +5,6 @@ Blockbreak_Direction
 Blockinteract_Direction  
 Blockplace_Direction  
 
-**Relations**
+**Relations**  
 [Active](#LinkHere)  
 [Actions](#LinkHere)  
