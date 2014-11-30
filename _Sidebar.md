@@ -1,5 +1,4 @@
-**Custom**
-
-# Custom1
-
-Custom2
+**Getting Started**
+* Installation
+* FAQ
+* Features
