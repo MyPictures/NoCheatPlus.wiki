@@ -20,14 +20,8 @@ Just a simple on/off switch for most checks.
 | **vl>X**      | Is meant to symbolize "violation level at least X". Used to define actions that will be executed only if players reached a certain violation level. Failing a check usually increases their "vl", not failing checks reduces it over time. Violation levels mean different things for different checks, e.g. they may describe moved distance beyond the limit, number of attacks above the attack limit, sent messages beyond the spam limit.|
 
 
-Lets take a look at an example: 
-`cancel vl>1500 log:flylong:0:5:cif cancel cmd:kickfly`  
-
-
-![](./Checks/Ressources/ActionExplenation.gif)
-
-
-
+**Example**
+![Action Explenation](./Checks/Ressources/ActionExplenation.gif)
 
 
 **References**  
