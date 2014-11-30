@@ -1,5 +1,5 @@
-[Blockbreak](#blockbreak) 
-[Blockinteract](#blockinteract) 
+[Blockbreak](#blockbreak)  
+[Blockinteract](#blockinteract)  
 [Blockplace](#blockplace)
 [Chat](#chat)
 [Combined](#combined)
