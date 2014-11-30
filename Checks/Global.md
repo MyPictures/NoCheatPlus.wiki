@@ -5,7 +5,7 @@ Just a simple on/off switch for most checks.
 **True**: Enables that check  
 **False**: Disables that check  
  
-**Notes**:
+**Notes**
 * Remember that NoCheatPlus will still load up the check on start-up even if its set to false.  
 * Disabling a dependency form another check will turn it into a ghost (Wont do anything, like its disabled)  
 
