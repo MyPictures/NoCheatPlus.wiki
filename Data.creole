@@ -6,4 +6,4 @@ The data section allows you to specify a data expiration duration for players da
 |History|Setting this to true will also clean away the violation history of those players|
 
 **References** 
-* [[Backend#violations|Violations]]
+* [[Backend|Violations]]
