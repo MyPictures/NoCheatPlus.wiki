@@ -4,9 +4,4 @@ The data section allows you to specify a data expiration duration for players da
 
 
 Duration | Time in minutes after which NoCheatPlus will remove the data of offline players
---- | --- | ---
-
-Markdown | Less | Pretty
---- | --- | ---
-Still | renders | **nicely
-1 | 2 | 3
+--- | --- |
