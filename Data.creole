@@ -7,4 +7,3 @@ The data section allows you to specify a data expiration duration for players da
 
 **References** 
 * [[Violations|Backend#violations]]
-[[Backend|Backend#violations]]
