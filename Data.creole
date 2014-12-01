@@ -4,3 +4,5 @@ The data section allows you to specify a data expiration duration for players da
 
 |Duration|Time in minutes after which NoCheatPlus will start cleaning the data of players that have been offline this long|
 |History|Setting this to true will also clean away the violation history of those players|
+
+*References*
