@@ -10,7 +10,7 @@ Here you can configure the different logging aspects of NoCheatPlus.\\
 |filename|Define how NoCheatPlus should call the logging file.|
 |subcriptions||
 
-Notes\\
+**Notes**\\
 * Prefixes can be blank if you only want to see the messages
 * Colour codes are supported in prefixes
 
