@@ -1,9 +1,9 @@
-This page lists all the config options that apply to the most existing checks.  
+This page lists all the config options that apply to the most existing features.  
 
 # Active
-Just a simple on/off switch for most checks.  
-**True**: Enables that check  
-**False**: Disables that check  
+Just a simple on/off switch for most features.  
+**True**: Enables that feature
+**False**: Disables that feature 
  
 **Notes**
 * Remember that NoCheatPlus will still load up the check on start-up even if its set to false.  
