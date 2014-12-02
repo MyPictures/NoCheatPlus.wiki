@@ -11,5 +11,5 @@ The data section allows you to specify a data expiration duration for players da
 |suppresswarnings||
 
 **References**\\ 
-[[Active|Global#active]]
+[[Active|Global#active]]\\
 [[Violations|Backend#violations]]
