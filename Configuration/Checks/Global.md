@@ -20,10 +20,10 @@ Just a simple on/off switch for most features.
 | **vl>X**      | Is meant to symbolize "violation level at least X". Used to define actions that will be executed only if players reached a certain violation level. Failing a check usually increases their "vl", not failing checks reduces it over time. Violation levels mean different things for different checks, e.g. they may describe moved distance beyond the limit, number of attacks above the attack limit, sent messages beyond the spam limit.|
 
 **Template**  
-![Action Explenation](./Checks/Ressources/ActionExplenation.gif)  
+![Action Explenation](./Configuration/Checks/Ressources/ActionExplenation.gif)  
 
 **Levels**  
-![Action Explenation](./Checks/Ressources/ActionLevels.gif)  
+![Action Explenation](./Configuration/Checks/Ressources/ActionLevels.gif)  
 Level 1: Will be executed if the violation is under 1000  
 Level 2: Will be executed if the violation is in range of 1000-1299  
 Level 3: Will be executed if the violation is 1300 and higher  
