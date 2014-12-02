@@ -6,8 +6,10 @@ The data section allows you to specify a data expiration duration for players da
 |History|Setting this to true will also clean away the violation history of those players|
 
 =Consistency Checks=
-
-
+|interval||
+|maxtime||
+|suppresswarnings||
 
 **References**\\ 
+[[Active|Global#active]]
 [[Violations|Backend#violations]]
