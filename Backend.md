@@ -1,5 +1,8 @@
 This page explains the core parts of NoCheatPlus, how it works and more.
 
+### Asynchronous
+
+
 ### Violations
 To count cheat attempts we use "VL" which stands for violation level in NoCheatPlus and its used 
 by Actions and Strings to punish players based on their violation level.
