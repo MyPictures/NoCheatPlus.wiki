@@ -1,7 +1,7 @@
 =Logging=
 
-|debug||
-|maxqueuesize||
+|debug|NoCheatPlus will print additional debug information in your console and log file if you set this to true.|
+|maxqueuesize|Maximal amount of debug info that can get queued before NoCheatPlus starts to drop them.|
 
 ==Backend==
 Here you can configure the different logging aspects of NoCheatPlus.\\
