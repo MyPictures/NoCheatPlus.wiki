@@ -1,0 +1,16 @@
+=Plugins=
+Here you can hide your plugins from being sniffed out using some simple tricks.
+==No permission==
+
+|message|| 
+|commands||
+
+==Unknown Command==
+|message|
+|commands|
+
+**Note**:
+* Use the protection bypass permission if you want curtain players/groups to bypass your plugin protection.
+
+**References**\\
+Permissions
