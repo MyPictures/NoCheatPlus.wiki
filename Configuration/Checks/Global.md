@@ -28,9 +28,7 @@ Level 1: Will be executed if the violation is under 1000
 Level 2: Will be executed if the violation is in range of 1000-1299  
 Level 3: Will be executed if the violation is 1300 and higher  
 
-Once a violation level reaches a **vl>X** limit all actions before that limit will become obsolete and wont be executed till the violation level goes down again. Now NoCheatPlus will execute the actions which are in the current level. 
-
-
+Once a violation level reaches a **vl>X** limit all actions before that limit will become obsolete and wont be executed till the violation level goes down again. Now NoCheatPlus will execute the actions which are in the current level. Remember that executed commands wont be rolled back, so if you banned someone on level 2 he/she wont get unbanned on level 3 unless you specified it in your actions.
 
 
 **References**  
