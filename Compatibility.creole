@@ -8,6 +8,14 @@ This section of the configuration file provides you with additional settings to 
 |allowinstabreak|The Fastbreak check will ignore every block you put on this list which means that players can mine them faster then possible.|
 
 ===Overrideflags===
+This section allows you to tell NCP how to interpret blocks, concerning shape, if you can walk on them, walk through them and the like. The section represents a mapping from blocks to "flags". Blocks can be input by id (if it doesn't recognize numbers, use strings, e.g. "49" instead of 49) or by the Bukkit name (TODO: java doc link to bukkit + maybe latest spigot?).
+
+Typical settings would be:\\
+Air: TODO\\
+Full blocks like stone: TODO\\
+Blocks to both walk on and through (e.g. with complex yet unseen shape): TODO\\
+
+There is one flag called "default", which you can use for using the already set flags, which NCP might already have initialized (only use where you know what it means, set checks.blockbreak.debug to true, in order to dump the flags already set by NCP on /reload).
 
 **References**\\
 Passable\\
