@@ -1,0 +1,14 @@
+=Compatibility=
+
+|managelisteners||
+|bukkitapionly||
+
+==Blocks==
+|ignorepassable|The Passable check will ignore every block you put on this list and allow to noclip thought it.|
+|allowinstabreak|The Fastbreak check will ignore every block you put on this list which means that players can mine them faster then possible.|
+
+===Overrideflags===
+
+**References**\\
+Passable\\
+Fastbreak\\
