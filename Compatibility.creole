@@ -1,5 +1,5 @@
 =Compatibility=
-This section of the configuration file provides you with additional settings to improve compatibility with blocks that ncp doesn't recognize and modified servers.
+This section of the configuration file provides you with additional settings to improve overall compatibility stuff.
 |managelisteners||
 |bukkitapionly|Setting this to true will force NoCheatPlus to only run with the BukkitAPI instead of using internals.|
 
