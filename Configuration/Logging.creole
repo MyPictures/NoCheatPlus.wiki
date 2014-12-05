@@ -11,7 +11,7 @@ Here you can configure the different logging aspects of NoCheatPlus.\\
 |prefix|Allows you to set the prefix of the logging messages.|
 |asynchronous|NoCheatPlus will log asynchronously if this is set to true.|
 |filename|Specify an existing folder or a name without extension (must not exist as file), and NCP will create a log file for each run and reload, named by date, all within that folder.|
-|subcriptions||
+|subcriptions|Enabling subcriptions will allow other things but players to receive ingame notifications (permission subscriptions).|
 
 **Notes**\\
 * Prefixes can be blank if you only want to see the messages
