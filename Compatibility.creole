@@ -1,7 +1,7 @@
 =Compatibility=
 This section of the configuration file provides you with additional settings to improve overall compatibility stuff.
 |managelisteners||
-|bukkitapionly|Setting this to true will force NoCheatPlus to only run with the BukkitAPI instead of using internals.|
+|bukkitapionly|Setting this to true will force NoCheatPlus to only run with the BukkitAPI instead of also using internals.|
 
 ==Blocks==
 |ignorepassable|The Passable check will ignore every block you put on this list and allow to noclip thought it.|
