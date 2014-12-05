@@ -40,9 +40,9 @@ TODO: Better descriptions, stress the useful ones, more on the actual mechanics,
 |ice|Ice - for sliding on it.|
 |leaves|LEAVES|
 |thin_fence|THIN FENCE (glass panes, iron fence)|
-|collide_edges|Meta-flag to indicate that the (max.-) edges should mean a collision, can be passed to collidesBlock.|
 |thick_fence|Thick fence (default wooden fence).|
-|passable_xa|Fence gate style with 0x04 being fully passable.|
+|passable_x4|Fence gate style with 0x04 being fully passable.|
+|collide_edges|Meta-flag to indicate that the (max.-) edges should mean a collision, can be passed to collidesBlock.|
 
 **References**\\
 Passable\\
