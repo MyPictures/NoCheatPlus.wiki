@@ -6,9 +6,11 @@ The data section allows you to specify a data expiration duration for players da
 |History|Setting this to true will also clean away the violation history of those players|
 
 =Consistency Checks=
-|interval||
-|maxtime||
-|suppresswarnings||
+**EDIT THIS:** it's doing consistency checks for some internal mappings and also might release some memory
+|interval|Interval in seconds at which NC+ will check for consistency|
+|maxtime|The maximal limit given in milliseconds that NoCheatPlus can take for a consistency check. If it exceed it will get aborted. Value has to be in range of 1 to 50.|
+|suppresswarnings|Setting this to true will not print any alerts in the console or nocheatplus.log|
+
 
 **References**\\ 
 [[Active|Global#active]]\\
