@@ -10,4 +10,4 @@ Fastbreak enforces players to break blocks with realistic speed when being in su
 * The frequency check will limit the number of blocks per second too, so it acts as a fall-back.
 
 **Reference**\\
-* Active
+Active
