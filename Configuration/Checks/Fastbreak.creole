@@ -7,8 +7,7 @@ Fastbreak enforces players to break blocks with realistic speed when being in su
 
 **Notes**:
 * Blocks with a low breaking time could break instantly if [their breaking time - set delay] results in a small value
-* The frequency check will cover blocks that break nearly instantly (leaves and shears for example)
-* Experiment around with grace and delay if you encounter latency false positives with fastbreak
+* The frequency check will limit the number of blocks per second too, so it acts as a fall-back.
 
 **Reference**\\
 * Active
