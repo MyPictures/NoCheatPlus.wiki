@@ -1,0 +1,10 @@
+Preventing players from breaking too many blocks in one bunch is the job of our Frequency check
+
+|intervalcreative|
+|intervalsurvival|
+|shortterm ticks|
+|shortterm limit|
+
+**References**\\
+Active\\
+Actions\\
