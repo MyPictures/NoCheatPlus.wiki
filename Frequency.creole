@@ -1,7 +1,5 @@
 Preventing players from breaking too many blocks in no time is the job of our Frequency check. 
 
-. 
-
 |intervalcreative|Set cool-down in milliseconds (ms) that a player has to wait before breaking the next block in creative gamemode|
 |intervalsurvival|Set cool-down in milliseconds (ms) that a player has to wait before breaking the next block in survival gamemode|
 |shortterm //ticks//|Set a number of server ticks that have to pass before shortterm check jumps in|
