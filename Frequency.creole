@@ -1,10 +1,14 @@
 Preventing players from breaking too many blocks in one bunch is the job of our Frequency check
 
-|intervalcreative|
-|intervalsurvival|
-|shortterm ticks|
-|shortterm limit|
+|intervalcreative|Set cool-down in milliseconds (ms) that a player has to wait before breaking the next block in creative gamemode|
+|intervalsurvival|Set cool-down in milliseconds (ms) that a player has to wait before breaking the next block in survival gamemode|
+|shortterm //ticks//|Set a number of server ticks that have to pass before shortterm check jumps in|
+|shortterm //limit//|Set maximal amount of blocks that can be broken for every shortterm check|
+
+**Note**\\
+- The interval checks are longterm and check every 2 seconds
 
 **References**\\
 Active\\
 Actions\\
+Long-term and Short-term
