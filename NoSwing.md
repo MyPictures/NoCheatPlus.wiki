@@ -11,4 +11,5 @@ This check forces your players to swing their arm before they can do something.
 * The interact check also covers blockplace cases since the BukkitAPI throws a interact event first and after that a place event
 
 **Relations**  
+[Active](Global#active)  
 [Actions](Global#actions)
