@@ -7,7 +7,7 @@ BlockInteract: Jump in when a player tries to interact with a block (lever, door
 Blockplace: Gets activated when a player tries to place a block
 Fight: Here NoSwing watches that all players swing their arm when they hit another player, animal or monster
 
-Note
+**Note**
 * The interact check also covers blockplace cases since the BukkitAPI throws a interact event first and after that a place event
 
 **Relations**  
