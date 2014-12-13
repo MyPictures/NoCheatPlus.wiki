@@ -1,12 +1,14 @@
-This check forces your players to do the "arm swing" animation before they can do something.
+This check forces your players to swing their arm before they can do something.
 
-NoSwing is implemented in 4 different fashions:
+NoSwing is implemented in 4 different forms:
 
-Blockbreak: Forces to swing arm when breaking a block
-BlockInteract: Forces to swing arm when interacting with something
-Blockplace: Forces to swing arm when trying to place a block
-Fight: Forces to swing arm when trying to hit another entity 
+Blockbreak: Occurs when a player tries to break a block
+BlockInteract: Jump in when a player tries to interact with a block (lever, door and more)
+Blockplace: Gets activated when a player tries to place a block
+Fight: Here NoSwing watches that all players swing their arm when they hit another player, animal or monster
+
+Note
+* The interact check also covers blockplace cases since the BukkitAPI throws a interact event first and after that a place event
 
 **Relations**  
-[Actions](Global#actions)  
-Entity
+[Actions](Global#actions)
