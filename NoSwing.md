@@ -1,7 +1,7 @@
 This check forces your players to swing their arm before they can do something.
 
-NoSwing is implemented in 4 different forms:
 
+It's implemented in 4 different variants:
 Blockbreak: Occurs when a player tries to break a block
 BlockInteract: Jump in when a player tries to interact with a block (lever, door and more)
 Blockplace: Gets activated when a player tries to place a block
