@@ -1,7 +1,7 @@
 This check forces your players to swing their arm before they can do something.
 
 
-It's implemented in 4 different variants:  
+**It's implemented in 4 different variants**:  
 Blockbreak _Occurs when a player tries to break a block_  
 BlockInteract _Jump in when a player tries to interact with a block (lever, door and more)_  
 Blockplace _Gets activated when a player tries to place a block_  
