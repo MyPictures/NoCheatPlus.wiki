@@ -8,5 +8,5 @@ Blockplace: Forces to swing arm when trying to place a block
 Fight: Forces to swing arm when trying to hit another entity 
 
 **Relations**  
-[Actions](Global#actions) 
+[Actions](Global#actions)  
 Entity
