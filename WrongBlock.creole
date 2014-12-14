@@ -2,7 +2,7 @@ This check forces your players to interact with the block first before they can 
 
 |level|Accumulated value after which to trigger a violation.|
 
-{{../Configuration/Checks/Ressources/LagMeter.gif|Image}}
+{{../Configuration/Checks/Ressources/LagMeter.gif|LagMeter}}
 
 **Relations**\\
 [[Active|Global#active]]\\
