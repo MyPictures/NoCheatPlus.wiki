@@ -1,0 +1,7 @@
+This check forces your players to interact with the block first before they can break it.
+
+|level|Accumulated value after which to trigger a violation.|
+
+**Relations**\\
+[[Active|Global#active]]\\
+[[Actions|Global#actions]]
