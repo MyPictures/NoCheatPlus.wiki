@@ -1,0 +1,17 @@
+==World-Specific configuration==
+How to create a world specific configuration file ?:
+# First create a empty yml file according to a world name on your server. Example: world_config.yml (the _ is required! And everything is case sensitive!)
+# Start-up your server or just run /ncp reload or /nocheatplus reload if your server is already running
+# NoCheatPlus should now write every setting available for world specific configuration in that/those empty yaml files
+# If you rather prefer to use some settings of your global config.yml then set "savebackconfig" to false and remove them from your world specific configuration file
+
+* End result in your [[https://github.com/asofold/NCPDocs/blob/master/wiki/resources/Configuration/cResources.creole#world-specific-configuration|explorer window]] after successfully creating some world specific config.yml files
+* Other examples: WorldName_config.yml, world_nether_config.yml, world_the_end_config.yml, HungerGames_config.yml or BackupWorld_config.yml
+
+Notes:
+* The world name is case sensitive (MiningWorld, theWorld etc.).
+* You can set savebackconfig to false, in order to not have NoCheatPlus add default values to a config file. Thus you can override just the values you are interested in and keep a minimal world-specific configuration file.
+* WorldName_config.yml has always higher priority then config.yml. So NoCheatPlus will first apply all settings from config.yml and then override them for a specific world using WorldName_config.yml
+* Some settings can only be used in the global config.yml and aren't multiworld compatible (Please don't just copy config.yml and rename it to WorldName_config.yml or similar.) 
+* World specific files can be created, changed or removed while your server and NoCheatPlus are running. Just use the /ncp reload or /nocheatplus reload command to let NoCheatPlus reread your configuration file.
+* If a world gets unloaded, deleted or renamed then NoCheatPlus will automaticly ignore your world specific configuration files you made for it
