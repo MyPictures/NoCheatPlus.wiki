@@ -1,4 +1,3 @@
-==World-Specific configuration==
 How to create a world specific configuration file ?:
 # First create a empty yml file according to a world name on your server. Example: world_config.yml (the _ is required! And everything is case sensitive!)
 # Start-up your server or just run /ncp reload or /nocheatplus reload if your server is already running
