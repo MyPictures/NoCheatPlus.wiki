@@ -1,6 +1,6 @@
 How to create a world specific configuration file ?:
 # Create a empty yml file according to a world name on your server. Example: world_config.yml
-[[Download|../Ressources/world_nether_config.zip]]
+ [[Download|..Ressources/world_nether_config.zip]]
 # Start-up your server or just run /ncp reload or /nocheatplus reload if your server is already running
 # NoCheatPlus should now write every setting available for world specific configuration in that/those empty yaml files
 # If you rather prefer to use some settings of your global config.yml then set "savebackconfig" to false and remove them from your world specific configuration file
