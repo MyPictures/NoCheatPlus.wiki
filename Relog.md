@@ -9,6 +9,6 @@ Relog prevents players from re-logging too fast.
 | kickmessage            | |
 
 
-References
+**References**
 * Active
 * Actions
