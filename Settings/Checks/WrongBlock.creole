@@ -1,9 +1,0 @@
-This check forces your players to interact with the block first before they can break it.
-
-|level|Accumulated value after which to trigger a violation.|
-
-{{https://raw.githubusercontent.com/wiki/MyPictures/NoCheatPlus/Configuration/Checks/Ressources/LagMeter.gif|LagMeter}}
-
-**Relations**\\
-[[Active|Global#active]]\\
-[[Actions|Global#actions]]
