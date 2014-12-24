@@ -1,10 +1,10 @@
-`checks.blockplace` Prevents Players from throwing projectiles (experience bottles, eggs, monster eggs, eyes of ender, ender pearls) really quickly in order to crash the server.
+`checks.blockplace.speed` Prevents Players from throwing projectiles (experience bottles, eggs, monster eggs, eyes of ender, ender pearls) really quickly in order to crash the server.
 
 | Option    | Description |
 | :-------- | :---------- |
 | interval  | The time (in milliseconds) between each thrown projectile. It takes more than 150 ms if the player is keeping his/her right button pressed. |
 
-`checks.blockinteract` The speed check limits the amount of interactions a player can do to a block in a given time frame. It was originally invented to prevent spam on blocks like doors which could even crash clients with bad hardware.
+`checks.blockinteract.speed` The speed check limits the amount of interactions a player can do to a block in a given time frame. It was originally invented to prevent spam on blocks like doors which could even crash clients with bad hardware.
 
 | Option    | Description |
 | :-------- | :---------- |
