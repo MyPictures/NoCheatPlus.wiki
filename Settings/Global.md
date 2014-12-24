@@ -13,7 +13,7 @@ Just a simple on/off switch for most features.
 "Actions" is kind off the task scheduler of NoCheatPlus, here you define which actions NC+ should take at a defined violation level.  
 
 | Action        | Description  |
-| ------------- | :------------|
+| :------------- | :------------|
 | **cancel**    | The effects of the action "cancel" depend on the check that it is used for. Usually it means to prevent something from happening, e.g. stop an attack or prevent sending of a chat message.|
 | **log**       | Create and show/log a message. Log messages can be customized in how often, when and where they are registered/shown.|
 | **cmd**       | Execute a command of Bukkit or another plugin as if it were typed into the server console by an admin. Like logging, these can be customized.|
