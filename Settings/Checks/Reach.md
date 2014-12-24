@@ -6,7 +6,7 @@ Reach basically limits the distance from player to object to somewhat realistic 
 `checks.blockplace` Check runs after a block has been placed  
 `checks.fight` Check makes sure that reach distance was legal after every interaction with a player/animal/monster  
 
-| Option              | Description        |
+| Option               | Description        |
 | :------------------- | :----------------- |
 | survivalflydistance | Maximum attack distance in which the reach check can accumulate to in survivalmode. Statically about 3 or 3.5 applies, with latency and moving 4.5 makes sense. |
 | penalty             | Extra attack penalty for close combat, dealt on violations. |
