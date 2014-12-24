@@ -4,6 +4,6 @@ Visible uses ray tracing to prevent players from interaction with blocks (levers
 * This of course only works with blocks and not entities (yet)
 
 **References**
-* Ray tracing
 * Active
 * Actions
+* Ray tracing
