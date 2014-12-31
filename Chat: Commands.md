@@ -15,4 +15,5 @@ This check prevents command spamming and even implements a shortterm check which
 * Active
 * Actions
 * Text
+* Captcha
 * Long-term and Short-term
