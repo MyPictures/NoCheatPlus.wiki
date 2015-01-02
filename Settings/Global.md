@@ -1,4 +1,4 @@
-This page lists all the config options that apply to the most existing features.  
+This page lists all the config options that apply to the multiple existing features.  
 
 # Active
 Just a simple on/off switch for most features.  
