@@ -2,7 +2,7 @@ This page lists all the config options that apply to the most existing features.
 
 # Active
 Just a simple on/off switch for most features.  
-**True**: Enables that feature
+**True**: Enables that feature  
 **False**: Disables that feature 
  
 **Notes**
