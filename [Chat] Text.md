@@ -46,6 +46,20 @@ This section allows to alter message-specific weights.
 
 ## Global
 
+| Option              | Description |
+| :------------------ | :---------- |
+| weight              |  |
+| words _active_      |  |
+| prefixes _active_   |  |
+| similarity _active_ |  |
+
+## Player
+
+| Option              | Description |
+| :------------------ | :---------- |
+| words _active_      |  |
+| prefixes _active_   |  |
+| similarity _active_ |  |
 
 **References**   
 * Active
