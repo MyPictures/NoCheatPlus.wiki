@@ -1,7 +1,7 @@
-This check check makes sure that there is a bed near the player if he/she tries to leave it to prevent:
-* Invalid movement
+Makes sure that there has been a bed near the player if he/she tries to leave it. Without bedleave players could abuse the small "teleportation" you do when you exit a bed to do:
+* Invalid movements
 * Slow flying without SurvivalFly noticing
-* Can be abused for a client sided god-mode (invincible player)
+* A Client sided god-mode (invincible player)
 
 **Supports**
 * [Moving] SurvivalFly
