@@ -22,7 +22,7 @@
 `nocheatplus.command.version` Can view the version information with _/ncp version_  
 
 #### Auxiliary Commands
-`nocheatplus.command.allowlogin` Can remove temporary kicked players with _/ncp allowlogin_
+`nocheatplus.command.allowlogin` Can remove temporary kicked players with _/ncp allowlogin_  
 `nocheatplus.command.ban` Can ban players with _/ncp ban_  
 `nocheatplus.command.delay` Can delay command execution with _/ncp delay_  
 `nocheatplus.command.denylogin` Can temporary kick players with _/ncp denylogin_  
