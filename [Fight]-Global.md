@@ -2,7 +2,7 @@ This page lists miscellaneous config options regarding fighting.
 
 | Option                  | Description |
 | :---------------------- | :---------- |
-| canceldead              | Prevent players that already died from hitting other players/creatures. |
+| canceldead              | Prevent dead players from hitting other players/creatures while being still dead. |
 | toolchangepenalty       | Set the amount of time in milliseconds a player has to wait till he will be able to hit again after switching a item in his hotbar. |
 
 **Notes**
