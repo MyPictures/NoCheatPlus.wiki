@@ -13,4 +13,4 @@ This page lists miscellaneous config options regarding fighting.
 
 **Reference**
 * Violations
-# [Combined] Yawrate
+* [Combined] Yawrate
