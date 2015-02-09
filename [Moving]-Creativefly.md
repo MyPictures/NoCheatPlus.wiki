@@ -2,7 +2,7 @@ This check limits the flying speed for players that are playing in creative and 
 
 | Option              | Description |
 | :------------------ | :---------- |
-| ignoreallowflight   | Usually fly plugins should set that a player is allowed to fly, which then will be recognized by NCP to use creativefly instead of survivalfly for checking. With setting this to true you can force NCP to ignore this property. |
+| ignoreallowflight   | If set to true, players who are not flying but set to be _allowed to fly_ are still checked by the survivalfly check ~ expect minor set backs happening then. |
 | ignorecreative      | Normally players in creative mode are checked by creativefly by default. Setting this to true will let NCP use survivalfly instead, unless for allow-flight or exemptions. |
 | horizontalspeed     | Modifier for the maximally allowed horizontal speed. 100 means "normal" creative mode speed. 200 would be twice the speed. |
 | maxheight           | This is a height limit which is counted from above the worlds maximum height (usually resulting in 256 + maxheight). |
