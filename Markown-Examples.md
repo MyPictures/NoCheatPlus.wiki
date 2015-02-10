@@ -12,11 +12,19 @@ _Italic_
 ##### 5
 ###### 6
 
+# Links
+
+http://google.com  
+[Google](http://google.com)
+
+![NoLogo](http://dev.bukkit.org/media/images/74/374/NoLogo.gif)
+
 # References
 
 [text to link][link1]
 
 [link1]: http://where.it.links.to
+
 
 # Tables
 
