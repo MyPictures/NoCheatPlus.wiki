@@ -8,7 +8,7 @@ Fastbreak enforces players to break blocks with realistic speed when being in su
 | :--------------- | :---------- |
 | strict           | If set to true, fastbreak will measure the time from interaction to block break. If set to false, it will measure the time from block break to block break, which allows one cheated fast break always, but enforces normal speed for sequences of block breaks, being less strict in laggy environments, or in case the server mod does the interact events differently. |
 | delay            | Here you can give a little bit of additional per block breaking time in order to avoid false positives when events get delayed by the server tick. NoCheatPlus reads this value in milliseconds (ms). |
-| intervalsurvival ||
+| intervalsurvival | Modifier in % for block breaking duration in survival mode. Do not set to something higher or all block breaking is likely to become violations. |
 | grace            | Set a value in milliseconds (ms) that players will be allowed to mine faster in each check period of fastbreak. |
 
 **Notes**
