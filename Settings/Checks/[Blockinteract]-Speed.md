@@ -6,7 +6,7 @@ The speed check limits the amount of interactions a player can do within a given
 
 | Option    | Description |
 | :-------- | :---------- |
-| interval  | Interval in ms (milliseconds) at how long the speed check will keep the counted data before starting from 0 again. |
+| interval  | Interval in ms (milliseconds) for how long the speed check will keep the counted data before starting from 0 again. |
 | limit     | Maximal amount of interactions that can be done in that given interval |
 
 **Notes**
