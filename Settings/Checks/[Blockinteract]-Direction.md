@@ -1,5 +1,5 @@
 Config path: `checks.blockinteract.direction`  
-Permission: `nocheatplus.checks.blockinteract.direction`  
+Permission (bypass): `nocheatplus.checks.blockinteract.direction`  
 Exemption: `BLOCKINTERACT_DIRECTION`  
 
 The Direction check forces players to look (eye location) at the block they want to interact with.
