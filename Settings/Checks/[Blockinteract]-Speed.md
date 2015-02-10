@@ -1,3 +1,7 @@
+Config path: `checks.blockinteract.speed`  
+Permissions: `nocheatplus.checks.blockinteract.speed`  
+Exemption: `BLOCKINTERACT_SPEED`  
+
 The speed check limits the amount of interactions a player can do to a block in a given time frame. It was originally invented to prevent spam on blocks like doors which could even crash clients with bad hardware.
 
 | Option    | Description |
