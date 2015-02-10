@@ -12,7 +12,7 @@ Fastbreak forces players to break blocks with realistic speed when being in surv
 | grace            | Set a value in milliseconds (ms) that players will be allowed to mine faster in each check period of fastbreak. |
 
 **Notes**
-* Blocks with a low breaking time could break instantly if [their breaking time - set delay] results in a small value
+* Blocks with a low breaking time could allow instant breaking if [their breaking time - set delay] results in a small value
 * Fastbreak combines with the frequency check: the latter will hard-limit the number of blocks regardless of type, which is important if the fastbreak check allows "instant" breaking.
 * Do not set intervalsurvival to something higher then 100% or all block breaking is likely to become violations.
 
