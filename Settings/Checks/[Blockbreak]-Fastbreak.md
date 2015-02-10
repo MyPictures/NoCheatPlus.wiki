@@ -1,3 +1,7 @@
+Config path: `checks.blockbreak.fastbreak`  
+Permission: `nocheatplus.checks.blockbreak.fastbreak`  
+Exemption: `BLOCKBREAK_FASTBREAK`  
+
 Fastbreak enforces players to break blocks with realistic speed when being in survival gamemode. In order to smooth out lag spikes we allow a tiny bit of faster block breaking times to avoid false positives when server or client encounter latency (be it network or CPU time-outs). 
 
 | Option           | Description |
