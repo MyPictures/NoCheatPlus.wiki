@@ -2,7 +2,7 @@ Config path: `checks.blockbreak.reach`
 Permission (bypass): `nocheatplus.checks.blockbreak.reach`  
 Exemption: `BLOCKBREAK_REACH`  
 
-Reach basically ensures that the distance between player and block was okay before the block breaks.
+Players may slightly increase the distance at which they can break blocks. This check will try to identify that by comparing player and block location.
 
 **References**  
 * Active
