@@ -11,7 +11,7 @@ Preventing players from breaking too many blocks in no time is the job of our Fr
 | shortterm _ticks_   | Number of server ticks (50 ms each) to keep track for limiting short term bursts. |
 | shortterm _limit_   | Number of blocks to allow within the specified serverticks. |
 
-**Note**
+**Notes**
 * There is a general buffer counting in 2 seconds by default and allowing to accumulate as many blockbreaks as fit into the time given the intervalcreative and/or intervalsurvival settings interpreted as durations.
 * In addition it has a short term setting, also counting the blocks within the last n ticks and limiting the short term amount. This way players cannot break 80 blocks at once and then pause for two seconds.
 
