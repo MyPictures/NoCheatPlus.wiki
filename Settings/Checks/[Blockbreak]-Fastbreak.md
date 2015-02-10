@@ -16,6 +16,6 @@ Fastbreak enforces players to break blocks with realistic speed when being in su
 * The frequency check will limit the number of blocks per second too, so it acts as a fall-back.
 * Do not set intervalsurvival to something higher then 100% or all block breaking is likely to become violations.
 
-**Reference**  
+**References**  
 * Active
 * Actions
