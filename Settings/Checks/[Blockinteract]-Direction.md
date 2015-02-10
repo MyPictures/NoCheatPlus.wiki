@@ -10,5 +10,3 @@ The Direction check forces players to look (eye location) at the block they want
 **References**  
 * Active
 * Actions
-* [Block Break] Direction
-* [Block Place] Direction
