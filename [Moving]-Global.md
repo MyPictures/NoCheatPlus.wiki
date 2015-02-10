@@ -5,7 +5,7 @@ This page lists configuration options which affect or support multiple movement 
 | trace _size_                    | |
 | trace _mergedist_               | |
 | vehicles _preventdestroyown_    | Prevent to destroy a vehicle while they are riding/mounting it.|
-| vehicles _enforcelocation       | |
+| vehicles _enforcelocation_      | |
 | velocity _graceticks_           | |
 | velocity _activationcounter_    | |
 | velocity _activationticks_      | |
