@@ -1,5 +1,5 @@
 Config path: `checks.blockbreak.frequency`  
-Permission: `nocheatplus.checks.blockbreak.frequency`  
+Permission (bypass): `nocheatplus.checks.blockbreak.frequency`  
 Exemption: `BLOCKBREAK_FREQUENCY`  
 
 Preventing players from breaking too many blocks in no time is the job of our Frequency check. It does not account for how fast an individual block can be broken, instead the frequency check just sets an upper limit to block breaking. This way creative mode and breaking blocks that can be broken "instantly" are limited to a reasonable frequency of breaking blocks.
