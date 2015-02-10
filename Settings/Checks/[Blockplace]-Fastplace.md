@@ -1,4 +1,4 @@
-Config path: `checks.blockinteract.speed`  
+Config path: `checks.blockplace.fastplace`  
 Permission: `nocheatplus.checks.blockplace.fastplace`  
 Exemption: `BLOCKPLACE_FASTPLACE`  
 
