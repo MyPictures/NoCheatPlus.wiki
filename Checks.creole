@@ -1,10 +1,10 @@
 |=Checks|
 
-|**Block Break**|**Block Interact**|
-|Direction|Direction|
-|Fastbreak|Reach|
-|Frequency|Speed|
-|Noswing|Visible|
+|**Block Break**| |**Block Interact**|
+|Direction| |Direction|
+|Fastbreak| |Reach|
+|Frequency| |Speed|
+|Noswing| |Visible|
 |Reach|
 |Wrongblock|
 
