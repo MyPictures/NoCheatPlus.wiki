@@ -1,12 +1,13 @@
-|=Checks|
+=Checks
 
-|**Block Break**| |**Block Interact**|
-|Direction| |Direction|
-|Fastbreak| |Reach|
-|Frequency| |Speed|
-|Noswing| |Visible|
-|Reach|
-|Wrongblock|
+|**Block Break**| |**Block Interact**| |**Block Place**|
+|Direction| |Direction| |Against|
+|Fastbreak| |Reach| |Autosign|
+|Frequency| |Speed| |Direction|
+|Noswing| |Visible| |Fastplace|
+|Reach| | | |Reach|
+|Wrongblock| || |Noswing|
+|| || |Speed|
 
 
 == Block Break ==
