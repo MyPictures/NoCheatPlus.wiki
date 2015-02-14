@@ -1,7 +1,7 @@
 This check prevents players to place blocks against liquids or air.
 
 **Notes**
-* On modified Minecraft servers (modpacks etc.) you might need to disable this check because it might prevent you from placing cables and other blocks that do not touch the ground
+* Some (?extended) mods such as IC2 (via Forge) might allow placing blocks such as cables in/against air, so this feature might conflict there.
 
 **References**
 * Active
