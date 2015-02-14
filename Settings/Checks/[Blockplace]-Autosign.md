@@ -1,4 +1,9 @@
-This check ensures that players have taken their time to write the sign before being able to place it. Autosign basically prevents players from spam placing signs with a pre defined text.
+Config path: `checks.blockplace.autosign`  
+Permission (bypass): `nocheatplus.checks.blockplace.autosign`  
+Exemption: `BLOCKPLACE_AUTOSIGN`  
+
+This check ensures that players spend a minimum amount of time per written line, after having placed a sign.
+Autosign basically prevents players from spam placing signs with a pre defined text.
 
 
 **References**
