@@ -1,4 +1,4 @@
-This check prevents players from placing blocks against blocks like liquids or air.
+This check prevents players from attaching blocks to liquids or air.
 
 **Notes**
 * On modified Minecraft (modpacks etc.) servers you might need to disable this check because it might prevent you from placing cables and other blocks that do not touch the ground
