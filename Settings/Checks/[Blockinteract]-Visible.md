@@ -5,7 +5,7 @@ Exemption: `BLOCKINTERACT_VISIBLE`
 Visible uses ray tracing to prevent players from interaction with blocks (levers, buttons and more) trough walls.
 
 **Notes**
-* This only works with blocks and not with entities (yet)
+* This check does not cover interaction wit entities
 
 **References**
 * Active
