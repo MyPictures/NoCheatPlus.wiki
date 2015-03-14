@@ -6,7 +6,7 @@ Fastplace will prevent players from placing blocks too quickly by checking the i
 
 | Option             | Description |
 | :--------------    | :---------- |
-| limit              | |
+| limit              | Here you can set the amount of blocks a player can place every 2 seconds. |
 | shortterm _ticks_  | |
 | shortterm _limit_  | |
 
