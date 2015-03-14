@@ -7,8 +7,8 @@ Fastplace will prevent players from placing blocks too quickly by checking the i
 | Option             | Description |
 | :--------------    | :---------- |
 | limit              | Here you can set the amount of blocks a player can place every 2 seconds. |
-| shortterm _ticks_  | |
-| shortterm _limit_  | |
+| shortterm _ticks_  | Set the amount of server ticks that Fastplace has to wait before it checks again in short term. |
+| shortterm _limit_  | Set the amount of blocks a player is allowed to place for every tick based short term periods that you defined above. |
 
 
 **References**
