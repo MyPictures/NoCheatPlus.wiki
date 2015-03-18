@@ -1,7 +1,4 @@
-Ideas:  
-* I want shortterm to be better explained like in Frequency.md here
-
-This check prevents command spamming and even implements a shortterm check which only monitors in a couple of server ticks.
+This check aim to prevent command spamming (player chat only).
 
 | Setting           | Description |
 | :---------------- | :---------- |
