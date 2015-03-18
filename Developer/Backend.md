@@ -2,6 +2,11 @@ This page explains the core parts of NoCheatPlus, how it works and more.
 
 ### Asynchronous
 
+`When you execute something synchronously, you wait for it to finish before moving on to another task. When you execute something asynchronously, you can move on to another task before it finishes....`  
+[Adam Robinson (Stackoverflow)](http://stackoverflow.com/questions/748175/asynchronous-vs-synchronous-execution-what-does-it-really-mean?answertab=active#tab-top)
+
+NoCheatPlus does a couple of things asynchronously to improve performance on your server.  
+
 ### Long-term and Short-term
 Some checks like BLOCKBREAK_FREQUENCY implement another checking interval (shortterm) to catch and prevent very quick cheating more smoothly then the normal (longterm) check interval.
 
