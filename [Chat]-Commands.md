@@ -4,7 +4,7 @@ This check aim to prevent command spamming (player chat only).
 | :---------------- | :---------- |
 | exclusions        | A list of case sensitive commands to exclude from the commands check. Commands to match complete words, you cant add "/test" to allow "test123", whereas it is possible to use entries like "/region info" to exclude just that sub command. |
 | handleaschat      | A list of commands that should be handled by the text check instead. Typically makes sense for commands like "/me". Matching is the same principle as with exclusions. |
-| level             | Set level at which the commands check will throw 1 violation. |
+| level             | Set spam level at which the commands check will throw 1 violation. |
 | shortterm _ticks_ | Number of server ticks to count commands for shortterm checking. |
 | shortterm _level_ | Level for which to generate an exception. |
 
