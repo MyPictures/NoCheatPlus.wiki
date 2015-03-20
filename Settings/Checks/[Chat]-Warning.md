@@ -1,3 +1,5 @@
+Config path: `checks.chat.warning`  
+
 Allows you to warn the player of the chat.text and chat.commands weight levels, possibly before a violation is triggered.
 
 | Option         | Description |
