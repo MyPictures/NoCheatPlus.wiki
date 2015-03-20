@@ -1,5 +1,5 @@
 Config path: `checks.chat.relog`  
-Permission (bypass): `nocheatplus.checks.chat.reloge`  
+Permission (bypass): `nocheatplus.checks.chat.relog`  
 Exemption: `CHAT_RELOG`  
 
 Relog prevents players from re-logging too fast.  
