@@ -4,15 +4,20 @@ Allows you to warn the player of the chat.text and chat.commands weight levels, 
 
 | Option         | Description |
 | :------------- | :---------- |
-| level          |  |
-| message        |  |
-| timeout        |  |
+| level          | Percentage of level at which to warn. |
+| message        | This message will be sent to all of the players that fail a chat check. |
+| timeout        | Time in seconds before warning again. |
 
-Dependency:
+**Notes**
+* Currently warning does not necessarily happen before violations are being triggered.
+* Color codes are supported in message config
+* If for example your CHAT_TEXT_SHORTTERM check has level set to 160 you calculate: (160 / 100) * level you set here in warning. Result= The level at which warning will trigger for CHAT_TEXT_SHORTTERM
+
+**Dependency**
 * [Chat] Text
 * [Chat] Commands
 
-References:
+**References**
 * Active
 * [Chat] Text
 * [Chat] Commands
