@@ -1,3 +1,7 @@
+Config path: `checks.chat.text`  
+Permission (bypass): `nocheatplus.checks.chat.text`  
+Exemption: `CHAT_TEXT`  
+
 This is a complex check which is designed to stop chat spamming by assigning a configured amount "weight" to every chat message. NoCheatPlus will prevent further chat activity of someone that exceeded that weight and punish him based on what is set in your actions.
 
 | Option           | Description |
