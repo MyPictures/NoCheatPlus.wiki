@@ -1,3 +1,7 @@
+Config path: `checks.chat.commands`  
+Permission (bypass): `nocheatplus.checks.chat.commands`  
+Exemption: `CHAT_COMMANDS`  
+
 This check aim to prevent command spamming (player chat only).
 
 | Setting           | Description |
