@@ -13,8 +13,7 @@ The captcha feature can be used together with our text or commands spam check to
 | tries            | How many attempts will a player have to give the correct answer. A failed attempt will display the question again. Be generous here, as players may not be fast enough to read the question the first few times or be otherwise distracted. |
 
 **Dependency**
-* [CHAT] Commands
-* [CHAT] Text
+* [CHAT] Commands or [CHAT] Text
 
 **References**  
 * Active
