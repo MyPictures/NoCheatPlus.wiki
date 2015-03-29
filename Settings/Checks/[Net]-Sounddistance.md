@@ -6,7 +6,7 @@ This check prevents hackers from tracking far away players by abusing the weathe
 
 | Option              | Description |
 | :------------------ | :---------- |
-| maxdistance         | |
+| maxdistance         | Limit the distance (in blocks) at which weather can be heard for each player. |
 
 **References**  
 * Active
