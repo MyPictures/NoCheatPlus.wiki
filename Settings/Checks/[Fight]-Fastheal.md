@@ -1,3 +1,7 @@
+Config path: `checks.fight.fastheal`  
+Permission (bypass): `nocheatplus.checks.fight.fastheal`  
+Exemption: `FIGHT_FASTHEAL`  
+
 This check prevents players from generating healthy faster then possible.
 
 | Option              | Description |
