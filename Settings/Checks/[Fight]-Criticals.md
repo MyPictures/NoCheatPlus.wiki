@@ -1,4 +1,8 @@
-This check prevents players from faking critical hits by making sure that they are falling down properly.
+Config path: `checks.fight.criticals`  
+Permission (bypass): `nocheatplus.checks.fight.criticals`  
+Exemption: `FIGHT_CRITICALS`  
+
+This check prevents players from doing more damage to players and creatures by faking critical hits.
 
 | Option              | Description |
 | :------------------ | :---------- |
