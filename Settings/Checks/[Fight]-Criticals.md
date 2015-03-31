@@ -6,7 +6,7 @@ This check prevents players from doing more damage to players and creatures by f
 
 | Option              | Description |
 | :------------------ | :---------- |
-| falldistance        |             |
+| falldistance        | Jumping lower than this limit allows criticals violations. |
 
 **Notes**
 * In MC you need to hit someone while falling to get a critical hit.
