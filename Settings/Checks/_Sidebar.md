@@ -1,4 +1,4 @@
-[Home](Home)  
+<table width="100%"><tr><td>[[Home]]</td></tr></table>
 
 ## [Blockbreak]
 * Direction
