@@ -102,3 +102,5 @@ Some _span_ content.
 Hello World!</td>
 </tr>
 </table>
+
+Source: https://github.com/trentm/python-markdown2/blob/master/test/php-markdown-extra-cases/Inline%20HTML%20with%20Markdown%20content.text
