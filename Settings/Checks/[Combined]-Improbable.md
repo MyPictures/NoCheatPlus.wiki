@@ -1,8 +1,12 @@
+Config path: `checks.combined.improbable`  
+Permission (bypass): `nocheatplus.checks.combined.improbable`  
+Exemption: `COMBINED_IMPROBABLE`  
+
 The Improbable check combines a couple of fight checks to ensure a more precise fight checking for low level hacks that otherwise would only trigger low violations in various fight checks.
 
 | Option             | Description |
 | :--------------    | :---------- |
-| level              |             |
+| level              | The required level before Improbable takes actions against those kind of hacks. |
 
 **References**
 * Active
