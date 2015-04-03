@@ -1,3 +1,7 @@
+Config path: `checks.combined.invulnerable`  
+Permission (bypass): `nocheatplus.checks.combined.invulnerable`  
+Exemption: `COMBINED_INVULNERABLE`  
+
 | Option                  | Description |
 | :---------------------- | :---------- |
 | triggers _always_       | |

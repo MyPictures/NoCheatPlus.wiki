@@ -1,3 +1,7 @@
+Config path: `checks.inventory.instanteat`  
+Permission (bypass): `nocheatplus.checks.inventory.instanteat`  
+Exemption: `INVENTORY_INSTANTEAT`  
+
 This check was designed to prevent players from eating food faster then usually possible.
 
 **Note**
@@ -7,4 +11,4 @@ This check was designed to prevent players from eating food faster then usually 
 **References**  
 * Active
 * Actions
-* [Inventory]fastconsume
+* [Inventory] Fastconsume

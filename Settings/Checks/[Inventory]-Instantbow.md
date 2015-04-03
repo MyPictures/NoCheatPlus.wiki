@@ -1,3 +1,7 @@
+Config path: `checks.inventory.instantbow`  
+Permission (bypass): `nocheatplus.checks.inventory.instantbow`  
+Exemption: `INVENTORY_INSTANTBOW`  
+
 This check will make sure that your players use the proper fire speed to shoot arrows with a bow. InstantBow will take actions against players that try to go over the allowed limit.
 
 | Option              | Description |

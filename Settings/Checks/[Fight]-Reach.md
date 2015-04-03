@@ -1,3 +1,7 @@
+Config path: `checks.fight.reach`  
+Permission (bypass): `nocheatplus.checks.fight.reach`  
+Exemption: `FIGHT_REACH`  
+
 Players may slightly increase the distance at which they can attack enemy creatures/players. This check will try to identify that by comparing the distance between player and target location.
 
 | Option              | Description |

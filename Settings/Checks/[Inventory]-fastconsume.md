@@ -1,4 +1,8 @@
-Fastconsume replaces the former instaeat check and extends it by forcing vanilla consume durations on potions, water bottles and more.
+Config path: `checks.inventory.fastconsume`  
+Permission (bypass): `nocheatplus.checks.inventory.fastconsume`  
+Exemption: `INVENTORY_FASTCONSUME`  
+
+Fastconsume replaces the former Instanteat check and extends it by forcing vanilla consume durations on potions, water bottles and more.
 
 | Option              | Description |
 | :------------------ | :---------- |
@@ -7,9 +11,9 @@ Fastconsume replaces the former instaeat check and extends it by forcing vanilla
 | items               | |
 
 **Notes**
-* NoCheatPlus will automatically fallback to "instaeat" if your server does not support the consume event which fastconsume needs to work.
+* NoCheatPlus will automatically fallback to "Instanteat" if your server does not support the consume event which fastconsume needs to work.
 
 **References**  
 * Active
 * Actions
-* [Inventory] Instaeat
+* [Inventory] Instanteat

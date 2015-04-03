@@ -1,4 +1,8 @@
-To prevent chest stealer's or auto armor hacks we simple limit the click speed a player is allowed to use while managing his/her inventory. 
+Config path: `checks.inventory.fastclick`  
+Permission (bypass): `nocheatplus.checks.inventory.fastclick`  
+Exemption: `INVENTORY_FASTCLICK`  
+
+To prevent chest stealer's or auto armor hacks we simple limit the click speed a player is allowed to have while managing his/her inventory. 
 
 | Option              | Description |
 | :------------------ | :---------- |
