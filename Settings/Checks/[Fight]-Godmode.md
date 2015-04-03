@@ -6,8 +6,8 @@ Godmode combines a couple of mechanisms to prevent players from abusing weakness
 
 | Option              | Description |
 | :------------------ | :---------- |
-| minage              |             |
-| maxage              |             |
+| minage              | Minimal delay to count it as lagging. |
+| maxage              | Maximal delay to count it as lagging. |
 
 **References**  
 * Active
