@@ -7,7 +7,8 @@
 
 ## Configuartion
 * Checks
-* Multiworld  
+ * Global
+* Multiworld
 * Data
 * Logging
 * Protection
