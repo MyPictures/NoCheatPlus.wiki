@@ -22,6 +22,9 @@ Just a simple on/off switch for most features.
 **Template**  
 ![Action Explenation](https://raw.githubusercontent.com/wiki/MyPictures/NoCheatPlus/Ressources/ActionExplenation.gif)  
 
+THISTHIS
+![Action Explenation](ActionLevels)  
+
 **Levels**  
 ![Action Explenation](https://raw.githubusercontent.com/wiki/MyPictures/NoCheatPlus/Ressources/ActionLevels.gif)  
 Level 1: Will be executed if the violation is under 1000  
