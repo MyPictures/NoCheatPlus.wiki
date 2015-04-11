@@ -5,6 +5,8 @@
 * Permissions
 * 
 
-[Levels](ActionLevels)
+![Action Levels] [ActionLevels]
 
 PDF Cheat Sheet
+
+[Action Levels]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
