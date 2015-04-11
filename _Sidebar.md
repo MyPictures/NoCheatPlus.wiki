@@ -6,7 +6,7 @@
 * [Features](Features)
 
 ## Configuartion
-* [Checks] (Settings/Checks/Checks)
+* [Checks] (Checks)
  * Global
 * Multiworld
 * Data
