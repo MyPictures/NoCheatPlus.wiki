@@ -5,7 +5,7 @@
 * Permissions
 * 
 
-![Action Levels] [ActionLevels]
+![Action Levels] (ActionLevels)
 
 PDF Cheat Sheet
 
