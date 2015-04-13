@@ -6,8 +6,8 @@
 * 
 
 [[Backend|Backend]]
-![Example](wiki/Ressources/LagMeter.gif)
-[Example](wiki/Ressources/world_nether_config.zip)
+![Example](wiki/Resources/LagMeter.gif)
+[Example](wiki/Resources/world_nether_config.zip)
 
 PDF Cheat Sheet
 
