@@ -11,6 +11,9 @@
 
 
 
+
+
+YOU ARE ABOUND TO ENTER THE BROKEN AREA! DON'T SCROLL DOWN!
 =Checks
 
 |**Block Break**| |**Block Interact**| |**Block Place**|
