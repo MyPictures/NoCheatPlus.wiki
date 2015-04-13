@@ -6,6 +6,7 @@
 * 
 
 [[Backend|Backend]]
+[[ActionExplenation.gif]]
 
 PDF Cheat Sheet
 
