@@ -10,4 +10,4 @@ If you want to contribute content to this wiki there are a few points you should
  * If possible try to save your images in GIF using web colors only to keep the file sizes low and quick loading
 
 ## Resources
- * Upload your resource to wiki/Resources and point to it with `[Example](wiki/Resources/world_nether_config.zip)`
+ * Upload your resource to wiki/Resources and point to it with `[Example](wiki/Resources/world_nether_config.zip)` (Homepage) or `[Example](Resources/world_nether_config.zip)` (sub page)
