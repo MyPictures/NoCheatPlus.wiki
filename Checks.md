@@ -1,17 +1,19 @@
 # Checks
 
-| [Blockbreak]       | [Blockplace]       |
-|--------------------|--------------------|
-| Direction          |                    |
-| Fastbreak          |                    |
-| Frequency          |                    |
-| Noswing            |                    |
-| Reach              |                    |
-| Wrongblock         |                    |
+[Example]
+
+| [Blockbreak]       | [Blockinteract]    | [Blockplace]       |
+|--------------------|--------------------|--------------------|
+| Direction          | Direction          |                    |
+| Fastbreak          | Reach              |                    |
+| Frequency          | Speed              |                    |
+| Noswing            | Visible            |                    |
+| Reach              |                    |                    |
+| Wrongblock         |                    |                    |
 
 
 
-
+[Example]: (wiki/Resources/world_nether_config.zip)
 
 YOU ARE ABOUND TO ENTER THE BROKEN AREA! DON'T SCROLL DOWN!
 =Checks
