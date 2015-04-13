@@ -5,7 +5,7 @@
 * Permissions
 * 
 
-[Backend](../Backend)
+[[Backend|Backend]]
 
 PDF Cheat Sheet
 
