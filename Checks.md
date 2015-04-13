@@ -1,3 +1,16 @@
+# Checks
+
+| [Blockbreak]       | [Blockplace]       |
+|--------------------|--------------------|
+| Direction          |                    |
+| Fastbreak          |                    |
+| Frequency          |                    |
+| Noswing            |                    |
+| Reach              |                    |
+| Wrongblock         |                    |
+
+
+
 =Checks
 
 |**Block Break**| |**Block Interact**| |**Block Place**|
