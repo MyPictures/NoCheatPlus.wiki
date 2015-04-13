@@ -1,5 +1,8 @@
 If you want to contribute content to this wiki there are a few points you should pay attention on
 
+# Formats
+ * Please only use markdown or creole, MediaWiki for your pages
+
 # Linking
 * Always use internal links if you want to link on something which is on this wiki with: `[[Backend|Backend]]`
 
