@@ -1,10 +1,5 @@
 ![Title](https://raw.githubusercontent.com/asofold/NCPDocs/master/wiki/resources/sNCPBanner.gif)
 
-* Features
-* Checks
-* Permissions
-* 
+* [DBO]
 
-PDF Cheat Sheet
-
-[Action Levels]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
+[DBO]: http://dev.bukkit.org/bukkit-plugins/nocheatplus/
