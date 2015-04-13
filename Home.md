@@ -5,10 +5,6 @@
 * Permissions
 * 
 
-[[Backend|Backend]]
-![Example](wiki/Resources/LagMeter.gif)
-[Example](wiki/Resources/world_nether_config.zip)
-
 PDF Cheat Sheet
 
 [Action Levels]: https://d3i6fms1cm1j0i.cloudfront.net/github-wiki/images/technical-architecture.png
