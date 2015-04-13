@@ -1,7 +1,5 @@
 # Checks
 
-[Example]
-
 | [Blockbreak]       | [Blockinteract]    | [Blockplace]       |
 |--------------------|--------------------|--------------------|
 | Direction          | Direction          |                    |
@@ -10,10 +8,6 @@
 | Noswing            | Visible            |                    |
 | Reach              |                    |                    |
 | Wrongblock         |                    |                    |
-
-
-
-[Example]:(Resources/world_nether_config.zip)
 
 YOU ARE ABOUND TO ENTER THE BROKEN AREA! DON'T SCROLL DOWN!
 =Checks
