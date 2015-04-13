@@ -7,7 +7,7 @@
 
 [[Backend|Backend]]
 ![Example](wiki/Ressources/LagMeter.gif)
-![Example](wiki/Ressources/world_nether_config.zip)
+[Example](wiki/Ressources/world_nether_config.zip)
 
 PDF Cheat Sheet
 
