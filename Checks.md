@@ -1,13 +1,13 @@
 # Checks
 
-| [Blockbreak]       | [Blockinteract]    | [Blockplace]       |
-|--------------------|--------------------|--------------------|
-| [[Direction|[Blockbreak]-Direction]]          | Direction          |                    |
-| Fastbreak          | Reach              |                    |
-| Frequency          | Speed              |                    |
-| Noswing            | Visible            |                    |
-| Reach              |                    |                    |
-| Wrongblock         |                    |                    |
+| [Blockbreak]                            | [Blockinteract]    | [Blockplace]       |
+|-----------------------------------------|--------------------|--------------------|
+| [[Direction|[Blockbreak]-Direction]]    | Direction          |                    |
+| [[Fastbreak|[Blockbreak]-Fastbreak]]    | Reach              |                    |
+| [[Frequency|[Blockbreak]-Frequency]]    | Speed              |                    |
+| [[Noswing|[Blockbreak]-Noswing]]        | Visible            |                    |
+| [[Reach|[Blockbreak]-Reach]]            |                    |                    |
+| [[Wrongblock|[Blockbreak]-Wrongblock]]  |                    |                    |
 
 YOU ARE ABOUND TO ENTER THE BROKEN AREA! DON'T SCROLL DOWN!
 =Checks
