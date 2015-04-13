@@ -2,7 +2,7 @@
 
 | [Blockbreak]       | [Blockinteract]    | [Blockplace]       |
 |--------------------|--------------------|--------------------|
-| [[Direction|%5BBlockbreak%5D-Direction]]          | Direction          |                    |
+| [[Direction|[Blockbreak]-Direction]]          | Direction          |                    |
 | Fastbreak          | Reach              |                    |
 | Frequency          | Speed              |                    |
 | Noswing            | Visible            |                    |
