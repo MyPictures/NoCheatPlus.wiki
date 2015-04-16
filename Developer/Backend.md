@@ -17,8 +17,8 @@ To count cheat attempts we use "VL" which stands for violation level in NoCheatP
 by Actions and Strings to punish players based on their violation level.
 
 **Notes**  
-- Every check has its own violation level and generates it in a different way based on how the check counts (SurvivalFly will reach much higher VLs then BedLeave)
-- Depended on your configs the violation will be saved till you restart your server (even if hacker logs out)
+- Every check has its own violation levels and generates them in a different way based on how the check counts (SurvivalFly will reach much higher VLs then BedLeave)
+- Depended on your configs the violation will be saved till you restart your server (even on log out)
 
 **References**  
 Actions  
