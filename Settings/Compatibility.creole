@@ -18,7 +18,7 @@ Blocks to both walk on and through (e.g. with complex yet unseen shape): TODO\\
 There is one flag called "default", which you can use for using the already set flags, which NCP might already have initialized, e.g. if you want to just add a flag. (Only use where you know what it means, set checks.blockbreak.debug to true, in order to dump the flags that NCP is using internally to the log-file).
 
 TODO: Better descriptions, stress the useful ones, more on the actual mechanics, more on workarounds (if still present. Also shuffle the entries in the table below.
-|Flag|Meaning|
+|**Flag**|**Meaning**|
 |stairs|Stair blocks.|
 |liquid|General liquid|
 |solid|Minecraft isSolid result. Used for setting ground flag - Subject to change / rename.|
