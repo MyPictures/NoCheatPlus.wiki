@@ -1,5 +1,4 @@
 # Installation
-## Required
 1. Download NoCheatPlus from one of those 2 sources:
  * Release builds on [DBO]
  * Latest development build on [Jenkins]
@@ -8,7 +7,7 @@
 
 3. Start-up your server
 
-## Optimal
+# Configuration
 1. Make other plugins compatible with NoCheatPlus
 2. Setup permissions
 3. Configure NoCheatPlus
