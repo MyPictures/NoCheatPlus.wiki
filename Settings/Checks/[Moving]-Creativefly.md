@@ -1,7 +1,7 @@
 Config path: `checks.movement.creativefly`  
 Permission (bypass): `nocheatplus.checks.movement.creativefly`  
 Exemption: `MOVEMENT_CREATIVEFLY`  
-Better with: `[Movement] Morepackets`  
+Better with: `[Moving] Morepackets`  
 
 This check limits the flying speed for players that are playing in creative and spectator gamemode.
 
