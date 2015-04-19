@@ -1,20 +1,21 @@
 ## [Home](Home)  
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
+* [Known Issues](Known-Issues)
 * [Features](Features)
-* [Permissions](Permissions)
 * [Commands](Commands)
+* [Permissions](Permissions)
 
 ## Configuartion
-* [Checks](Checks)
- * [Global](Global)
- * [Strings] (Strings)
 * Multiworld
 * [Data](Data)
 * [Logging](Logging)
 * [Protection](Protection)
+* [Checks](Checks)
+ * [Global](Global)
+ * [Strings] (Strings)
+ * [Miscellaneous](Miscellaneous)
 * [Compatibility](Compatibility)
-* [Miscellaneous](Miscellaneous)
 
 ## Developers
 * [API](API)
@@ -22,5 +23,5 @@
 * Debugging
 
 ## Others
+* [Backgrounds](Backgrounds)
 * [Lag](Lag)
-* [Backend](Backend)
