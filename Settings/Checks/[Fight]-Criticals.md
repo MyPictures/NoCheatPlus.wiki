@@ -1,7 +1,7 @@
 Config path: `checks.fight.criticals`  
 Permission (bypass): `nocheatplus.checks.fight.criticals`  
 Exemption: `FIGHT_CRITICALS`  
-Better with: `[Movement] Survivalfly`  
+Better with: `[Moving] Survivalfly`  
 
 This check prevents players from doing more damage to players and creatures by faking critical hits.
 
