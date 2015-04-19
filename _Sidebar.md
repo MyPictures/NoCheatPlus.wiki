@@ -1,12 +1,12 @@
-[Home](Home)  
 
-## Getting Started
-* Installation
-* FAQ
+
+## [Home](Home)  
+* [Getting Started](Getting-Started)
+* [FAQ](FAQ)
 * [Features](Features)
 
 ## Configuartion
-* [Checks] (Checks)
+* [Checks](Checks)
  * Global
 * Multiworld
 * Data
