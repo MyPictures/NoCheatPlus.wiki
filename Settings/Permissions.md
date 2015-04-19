@@ -2,7 +2,7 @@
 
 ### Checks
 `nocheatplus.checks` Will be exempted from all checks  
-`nocheatplus.checks.<Check category here>` Exempts from all checks of a given check category
+`nocheatplus.checks.<Check category here>` Exempts from all checks of a given check category  
 `nocheatplus.checks.<Check category here>.<Check name here>` Exempts group of this check. Example: nocheatplus.checks.moving.creativefly will exempt from creativefly.
 
 #### Blockbreak
