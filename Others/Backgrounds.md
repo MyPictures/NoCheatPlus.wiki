@@ -19,7 +19,7 @@ by Actions and Strings to punish players based on their violation level.
 **Notes**  
 - Every check has its own violation levels and generates them in a different way based on how the check counts (SurvivalFly will reach much higher VLs compared to BedLeave)
 - By default the violation will be kept till you restart your server (even on log out)
-- Violation levels that have been logged are different compared to those shown in the info or history command
+- Violation levels that have been logged are different compared to those shown in the info or history command because the command ones only show the VLs that have been added
 
 **References**  
 Actions  
