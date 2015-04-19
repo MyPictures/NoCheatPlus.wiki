@@ -1,7 +1,7 @@
 Config path: `checks.movement.survivalfly`  
 Permission (bypass): `nocheatplus.checks.movement.survivalfly`  
 Exemption: `MOVEMENT_SURVIVALFLY`  
-Better with: `[Movement] Morepackets`  
+Better with: `[Moving] Morepackets`  
 
 SurvivalFly aims to control pretty much everything related to movement such as flying, running, swimming and more.
 
