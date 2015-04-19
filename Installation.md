@@ -3,9 +3,7 @@
  * Releases builds on [DBO]
  * Development builds on [Jenkins]
 
-2. Drop the NoCheatPlus.jar in your /plugins folder like this:  
-
-![Installation](Resources/Installation.gif)  
+2. Drop the NoCheatPlus.jar in your /plugins folder like this:  ![Installation](Resources/Installation.gif)  
 
 3. Start-up your server
 
