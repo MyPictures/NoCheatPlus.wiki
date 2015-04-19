@@ -1,7 +1,7 @@
 Config path: `checks.movement.nofall`  
 Permission (bypass): `nocheatplus.checks.movement.nofall`  
 Exemption: `MOVEMENT_NOFALL`  
-Depends on: `SurvivalFly`  
+Depends on: `[Movement] Survivalfly`  
 
 This is a sub check of survivalfly, it makes sure that the player gets the damage he/she is supposed to get.
 
