@@ -1,4 +1,4 @@
-This page explains the "behind the scene" ticks of NoCheatPlus, how it works and more.
+This page explains the "behind the scene" tricks of NoCheatPlus, how it works and more.
 
 ### Asynchronous
 
