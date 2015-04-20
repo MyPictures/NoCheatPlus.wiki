@@ -1,6 +1,6 @@
-Config path: `checks.movement.passable`  
-Permission (bypass): `nocheatplus.checks.movement.passable`  
-Exemption: `MOVEMENT_PASSABLE`  
+Config path: `checks.moving.passable`  
+Permission (bypass): `nocheatplus.checks.moving.passable`  
+Exemption: `MOVING_PASSABLE`  
 
 Passable prevents moving into or inside of blocks (noclip).
 

@@ -1,4 +1,4 @@
-This page lists configuration options which affect or support multiple movement checks.
+This page lists configuration options which affect or support multiple moving checks.
 
 | Option                          | Description |
 | :------------------------------ | :---------- |
@@ -10,7 +10,7 @@ This page lists configuration options which affect or support multiple movement 
 | velocity _activationcounter_    | |
 | velocity _activationticks_      | |
 | velocity _strictinvalidation_   | |
-| tempkickillegal                 | Setting this to false will just kick a player that does a illegal movement instead of tempban him for 24 hours. |
+| tempkickillegal                 | Setting this to false will just kick a player that does a illegal moving instead of tempban him for 24 hours. |
 | loadchunks _join_               | |
 | sprintinggrace                  | |
 | assumesprint                    | |

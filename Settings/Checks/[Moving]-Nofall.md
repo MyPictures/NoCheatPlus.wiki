@@ -1,7 +1,7 @@
-Config path: `checks.movement.nofall`  
-Permission (bypass): `nocheatplus.checks.movement.nofall`  
-Exemption: `MOVEMENT_NOFALL`  
-Depends on: `[Movement] Survivalfly`  
+Config path: `checks.moving.nofall`  
+Permission (bypass): `nocheatplus.checks.moving.nofall`  
+Exemption: `MOVING_NOFALL`  
+Depends on: `[Moving] Survivalfly`  
 
 This is a sub check of survivalfly, it makes sure that the player gets the damage he/she is supposed to get.
 
@@ -21,5 +21,5 @@ This is a sub check of survivalfly, it makes sure that the player gets the damag
 **References**  
 * Active
 * Actions
-* [Movement] Survivalfly
+* [Moving] Survivalfly
 * [Fight] Criticals

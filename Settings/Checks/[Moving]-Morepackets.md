@@ -1,6 +1,6 @@
-Config path: `checks.movement.morepackets`  
-Permission (bypass): `nocheatplus.checks.movement.morepackets`  
-Exemption: `MOVEMENT_MOREPACKETS`  
+Config path: `checks.moving.morepackets`  
+Permission (bypass): `nocheatplus.checks.moving.morepackets`  
+Exemption: `MOVING_MOREPACKETS`  
 
 The Morepackets check is complementary to the "runfly" check. While the "runfly" check(s) limit the distance a player can move per step, this "Morepackets" check limits the number of "steps" a player may take per second.
 
@@ -19,4 +19,4 @@ The Morepackets check is complementary to the "runfly" check. While the "runfly"
 **References**  
 * Active
 * Actions
-* [Movement] Survivalfly
+* [Moving] Survivalfly
