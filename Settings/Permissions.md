@@ -8,6 +8,8 @@
 #### Blockbreak
 `nocheatplus.checks.blockbreak.break.liquid` Is allowed to break water/lava 
 
+#### Client modifications
+
 ### Command
 `nocheatplus.command.commands` Can view all NC+ commands with _/ncp commands_  
 `nocheatplus.command.exempt` Can exempt players from checks with _/ncp exempt_  
@@ -38,3 +40,8 @@
 
 `nocheat.admin` Gives access to all [NoCheatPlus commands](https://github.com/MyPictures/NoCheatPlus/wiki/Commands) including Auxiliary ones  
 `nocheatplus.notify` Will receive hack notifications over in-game chat
+
+**References**
+* Client modifications
+* Checks
+* Commands
