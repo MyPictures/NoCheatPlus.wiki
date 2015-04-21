@@ -9,6 +9,36 @@
 `nocheatplus.checks.blockbreak.break.liquid` Is allowed to break water/lava 
 
 #### Client modifications
+`nocheatplus.mods.cjb`  
+`nocheatplus.mods.cjb.fly`  
+`nocheatplus.mods.cjb.radar`  
+`nocheatplus.mods.cjb.xray`  
+
+`nocheatplus.mods.rei.cave`  
+`nocheatplus.mods.rei.radar`  
+`nocheatplus.mods.rei.radar.animal`  
+`nocheatplus.mods.rei.radar.player`  
+`nocheatplus.mods.rei.radar.mob`  
+`nocheatplus.mods.rei.radar.other`  
+`nocheatplus.mods.rei.radar.slime`  
+`nocheatplus.mods.rei.radar.squid`  
+
+`nocheatplus.mods.smartmoving`  
+`nocheatplus.mods.smartmoving.climbing`  
+`nocheatplus.mods.smartmoving.crawling`  
+`nocheatplus.mods.smartmoving.flying`  
+`nocheatplus.mods.smartmoving.jumping`  
+`nocheatplus.mods.smartmoving.sliding`  
+`nocheatplus.mods.smartmoving.swimming`  
+
+`nocheatplus.mods.zombe`  
+`nocheatplus.mods.zombe.cheat`  
+`nocheatplus.mods.zombe.fly`  
+`nocheatplus.mods.zombe.noclip`  
+
+`nocheatplus.mods.journey`  
+`nocheatplus.mods.journey.radar`  
+`nocheatplus.mods.journey.cave`  
 
 ### Command
 `nocheatplus.command.commands` Can view all NC+ commands with _/ncp commands_  
