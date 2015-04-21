@@ -1,3 +1,5 @@
+# PLEASE NOTE THAT THIS WIKI IS UNDER CONSTRUCTION STILL SO SOME INFOS MIGHT BE INVALID/INCOMPLETE!
+
 ![Title](https://raw.githubusercontent.com/asofold/NCPDocs/master/wiki/resources/sNCPBanner.gif)
 
 * [DBO]
