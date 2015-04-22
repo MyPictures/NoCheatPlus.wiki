@@ -7,7 +7,7 @@
 * [Permissions](Permissions)
 
 ## Configuartion
-* Multiworld
+* [Multiworld](Multiworld)
 * [Data](Data)
 * [Logging](Logging)
 * [Protection](Protection)
