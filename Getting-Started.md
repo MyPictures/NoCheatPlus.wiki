@@ -10,7 +10,7 @@
 # Configuration
 1. Make other plugins compatible with NoCheatPlus
 2. Setup permissions
-3. Learn what YAML is and how to edit it
+3. [Learn what YAML is and how to edit it](YAML)
 4. Configure NoCheatPlus
 5. Study the Commands
 
