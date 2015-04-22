@@ -20,5 +20,5 @@ Here you can configure the different logging aspects of NoCheatPlus.\\
 
 **References**\\ 
 [[Active|Global#active]]\\
-[[Asynchronous|Backgrounds#asynchronous]]
+[[Asynchronous|Backgrounds#asynchronous]]\\
 Color codes
