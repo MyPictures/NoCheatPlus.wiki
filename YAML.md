@@ -9,4 +9,5 @@ NoCheatPlus uses YAML for the configuration which stands for "**Y**et **A**nothe
 * For those that use Notepad++ to edit their YAML files we recommend to enable "Replace by space" in Settings -> Preferences -> Tab Settings  
 ![Notepad++](Resources/Notepad++.gif)  
 
+
 [YAML Parser]: http://yaml-online-parser.appspot.com/
