@@ -1,4 +1,6 @@
 ## [Home](Home)  
+* [Commands](Commands)
+* [Permissions](Permissions)
 
 ## [Checks](Checks)
 
