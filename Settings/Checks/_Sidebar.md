@@ -2,11 +2,11 @@
 
 ## [Blockbreak]
 * [Direction]([Blockbreak]-Direction)
-* Fastbreak
-* Frequency
-* Noswing
-* Reach
-* Wrongblock
+* [Fastbreak]([Blockbreak]-Fastbreak)
+* [Frequency]([Blockbreak]-Frequency)
+* [Noswing]([Blockbreak]-Noswing)
+* [Reach]([Blockbreak]-Reach)
+* [Wrongblock]([Blockbreak]-Wrongblock)
 
 ## [Blockinteract]
 * Direction
