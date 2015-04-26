@@ -19,9 +19,14 @@
 
 ## Developers
 * [API](API)
-* Build-Infos
-* Debugging
+* [Debugging](Debugging)
+* [Dev Pinboard](Dev-Pinboard)
+* [Build Infos](Build-Infos)
+
 
 ## Others
 * [Backgrounds](Backgrounds)
 * [Lag](Lag)
+
+## Archive
+* [Old Builds](Old-Builds)

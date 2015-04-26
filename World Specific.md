@@ -1,1 +1,0 @@
-[world_nether_config](../Ressources/world_nether_config.zip)
