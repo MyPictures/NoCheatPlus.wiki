@@ -1,7 +1,7 @@
-<table width="100%"><tr><td>[[Home]]</td></tr></table>
+## [Home](Home)  
 
 ## [Blockbreak]
-* Direction
+* [Direction]([Blockbreak]-Direction)
 * Fastbreak
 * Frequency
 * Noswing
