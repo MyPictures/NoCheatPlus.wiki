@@ -12,7 +12,7 @@ Just a simple on/off switch for most features.
 # Actions
 "Actions" is kind off the task scheduler of NoCheatPlus, here you define which actions NC+ should take at a defined violation level.  
 
-## Overview
+## Overview and Customize 
 | Action        | Description  |
 | :------------- | :------------|
 | **cancel**    | The effects of the action "cancel" depend on the check that it is used for. Usually it means to prevent something from happening, e.g. stop an attack or prevent sending of a chat message. `cancel` |
