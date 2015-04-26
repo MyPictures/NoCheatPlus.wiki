@@ -7,3 +7,5 @@
 [DBO]: http://dev.bukkit.org/bukkit-plugins/nocheatplus/
 
 - [ ] Import over development.creole from https://github.com/asofold/NCPDocs/blob/master/wiki/development/development.creole
+- [ ] Migrate https://github.com/asofold/NCPDocs/blob/master/wiki/development/issues.creole to Known Issues page
+- [ ] Port over and update tickets.creole from https://github.com/asofold/NCPDocs/blob/master/wiki/development/tickets.creole
