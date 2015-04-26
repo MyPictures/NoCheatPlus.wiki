@@ -6,7 +6,6 @@ The hooks package of NCPCore contains two "managers" for different concepts to e
 
 Moving/flying skills might work with adding velocity to the player - if not, please provide us with a moving trace: using a development build of NCP, setting moving.debug to true (hidden setting). The console spam is very useful to find bugs. A workaround can be to add velocity to the MovingData of a player for some special cases, but for ordinary things we prefer to get a bug report!
  
-Take a look at the hooks packages of [[https://github.com/NoCheatPlus/NoCheatPlus/tree/master/NCPCore/src/main/java/fr/neatmonster/nocheatplus/hooks|NoCheatPlus]] and [[https://github.com/asofold/CompatNoCheatPlus/tree/master/CompatNoCheatPlus/src/me/asofold/bpl/cncp/hooks|CompatNoCheatPlus]] (/(/NCP modules changed with 3.9.2-RC-b520 !)//)
 ----
 There are more spots that are accessible, but most are "not officially supported", such as ConfigurationManager, DataManager, ExecutionHistory. Some are designs of older times, some are more like refactoring stages (probably stuck in it slightly).
 
