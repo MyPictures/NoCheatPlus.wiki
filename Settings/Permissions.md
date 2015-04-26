@@ -69,6 +69,9 @@
 `nocheat.admin` Gives access to all [NoCheatPlus commands](https://github.com/MyPictures/NoCheatPlus/wiki/Commands) including Auxiliary ones  
 `nocheatplus.notify` Will receive hack notifications over in-game chat
 
+**Notes**
+* By default NoCheatPlus assigns all permissions and gives full rights to players that have been `/op-ed` on your server. If you don't want to give OPs full access to all NoCheatPlus features then take a look in the configuration of your permissions plugin (Example with PermissionsEx: allowOps: false).
+
 **References**
 * Client modifications
 * Checks
