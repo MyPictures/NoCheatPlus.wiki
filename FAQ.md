@@ -4,10 +4,10 @@
 * [I gave my friend permissions for a mod but he stills get blocked by NoCheatPlus?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
 * [Will NoCheatPlus support plugins like mcMMO and Citizens out of the box?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
 * [Why isn't cncp (CompatNoCheatPlus) already integrated in NoCheatPlus?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [Can i use NoCheatPlus with another anti-hack plugin?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
+* [Can i use NoCheatPlus with another anti-hack plugin?](FAQ#why-do-you-have-commands-like-ncp-ban-ncp-kick-and-other)
 * [Why do you have commands like /ncp ban, /ncp kick and other?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [Is banning based on check alerts encouraged?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [Where is the "donate" button?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
+* [Is banning based on check alerts encouraged?](FAQ#is-banning-based-on-check-alerts-encouraged)
+* [Where is the "donate" button?](FAQ#where-is-the-donate-button)
 
 ### Why use NoCheatPlus instead of plugin X?
 It is up to you! NoCheatPlus puts emphasis on configurability allowing you to choose when to kick, ban, log, do anything at all, also allowing to adjust a lot of parameters to tweak checks for your needs. Other plugins may put emphasis on simplicity of configuration. All plugins strive to work fine "out of the box" without need to adapt much. Of course every plugin might have strengths and weaknesses on different fields - we suggest you match your needs against the features of the plugins, and ask if in doubt, feature lists can be incomplete.
