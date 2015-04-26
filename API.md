@@ -1,5 +1,5 @@
 # History of API changes
-* Builds 520: Some static methods have been changed to not static.
+* Build 520: Some static methods have been changed to not static.
 
 # Hooking into NoCheatPlus
 The hooks package of NCPCore contains two "managers" for different concepts to exempt players from checks.
