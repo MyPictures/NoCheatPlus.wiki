@@ -2,6 +2,7 @@
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
 * [Known Issues](Known-Issues)
+* [Support](Support)
 * [Features](Features)
 * [Commands](Commands)
 * [Permissions](Permissions)
