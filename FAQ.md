@@ -1,9 +1,9 @@
 **Table of Contents**
 * [Why use NoCheatPlus instead of plugin X?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [NoCheatPlus does not block any hacks on my server, I can login with any hack client and grief as much as I want without getting blocked?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [I gave my friend permissions for a mod but he stills get blocked by NoCheatPlus?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [Will NoCheatPlus support plugins like mcMMO and Citizens out of the box?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
-* [Why isn't cncp (CompatNoCheatPlus) already integrated in NoCheatPlus?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
+* [NoCheatPlus does not block any hacks on my server, I can login with any hack client and grief as much as I want without getting blocked?](FAQ#nocheatplus-does-not-block-any-hacks-on-my-server-i-can-login-with-any-hack-client-and-grief-as-much-as-i-want-without-getting-blocked)
+* [I gave my friend permissions for a mod but he stills get blocked by NoCheatPlus?](FAQ#i-gave-my-friend-permissions-for-a-mod-but-he-stills-get-blocked-by-nocheatplus)
+* [Will NoCheatPlus support plugins like mcMMO and Citizens out of the box?](FAQ#will-nocheatplus-support-plugins-like-mcmmo-and-citizens-out-of-the-box)
+* [Why isn't cncp (CompatNoCheatPlus) already integrated in NoCheatPlus?](FAQ#why-isnt-cncp-compatnocheatplus-already-integrated-in-nocheatplus)
 * [Can i use NoCheatPlus with another anti-hack plugin?](FAQ#why-do-you-have-commands-like-ncp-ban-ncp-kick-and-other)
 * [Why do you have commands like /ncp ban, /ncp kick and other?](FAQ#why-use-nocheatplus-instead-of-plugin-x)
 * [Is banning based on check alerts encouraged?](FAQ#is-banning-based-on-check-alerts-encouraged)
