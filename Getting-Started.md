@@ -9,10 +9,10 @@
 
 # Configuration
 1. Make other plugins compatible with NoCheatPlus
-2. Setup permissions
+2. [Setup permissions](Permissions)
 3. [Learn what YAML is and how to edit it](YAML)
-4. Configure NoCheatPlus
-5. Study the Commands
+4. [Configure NoCheatPlus](Home)
+5. [Study the Commands](Commands)
 
 [DBO]:http://dev.bukkit.org/bukkit-plugins/nocheatplus/files/
 [Jenkins]:http://ci.md-5.net/job/NoCheatPlus/lastSuccessfulBuild/artifact/target/NoCheatPlus.jar
