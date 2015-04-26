@@ -5,3 +5,5 @@
 * [DBO]
 
 [DBO]: http://dev.bukkit.org/bukkit-plugins/nocheatplus/
+
+- [ ] Import over development.creole from https://github.com/asofold/NCPDocs/blob/master/wiki/development/development.creole
