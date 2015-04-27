@@ -1,7 +1,3 @@
-=Tickets=
-
-This pages shows links to tickets on BukkitDev, sorted by categories.
-
 ===False positives===
 * [[http://dev.bukkit.org/bukkit-plugins/nocheatplus/tickets/364-improve-movement-checks-on-pistons/|[Ticket 364] Improve movement checks on pistons]]
 * [[http://dev.bukkit.org/bukkit-plugins/nocheatplus/tickets/378-sprint-hack-work-ca-30/|[Ticket 378] Sprint hack work (ca. 30%)]]
