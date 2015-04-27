@@ -11,4 +11,4 @@
 - [ ] Port over and update tickets.creole from https://github.com/asofold/NCPDocs/blob/master/wiki/development/tickets.creole
 
 
-![PDF](wiki/Resources/Icons/PDF.gif) **Ticket Management** [PDF](wiki/Resources/TicketManagement.pdf)
+![PDF](wiki/Resources/Icons/PDF.gif) [Ticket Management](wiki/Resources/TicketManagement.pdf)
