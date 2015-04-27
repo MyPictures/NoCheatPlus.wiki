@@ -1,3 +1,4 @@
+**Table of contents**
 * [General Issues](Known-Issues#general-issues)
  * [Hitting/Fighting](Known-Issues#hittingfighting)
  * [Moving/Passable](Known-Issues#movingpassable)
