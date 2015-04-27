@@ -4,6 +4,10 @@
 * Prevents speeding with vehicles by sending too many moves
 * Enforces fall damage
 * Prevents no-clipping
+
+## Net (Require ProtocolLib)
+* Prevents from spamming flying packets to nail other players down in their tracks or cause other unwanted side effects 
+* Prevents from tracking down other players by abusing a weakness in the Minecraft weather
  
 ## Fight
 * Enforces sane turning speeds
