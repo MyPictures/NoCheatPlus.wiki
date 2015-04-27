@@ -1,6 +1,16 @@
-This page attempts to summarize known issues, including uncertain issues.
-
-Feel free to expand this list over a ticket or doing a pull request for the NCPDocs.
+* [General Issues](Known-Issues#general-issues)
+ * [Hitting/Fighting](Known-Issues#hittingfighting)
+ * [Moving/Passable](Known-Issues#movingpassable)
+* [Compatibility Issues](Known-Issues#compatibility-issues)
+ * [NPCs](Known-Issues#npcs)
+ * [Skills, machines and other](Known-Issues#skills-machines-and-other)
+ * [Super jumps and flying skills](Known-Issues#super-jumps-and-flying-skills)
+ * [Tekkit, FeedTheBeast, Hexxit and all the other mod packs](Known-Issues#tekkit-feedthebeast-hexxit-and-all-the-other-mod-packs)
+ * [Spout and CompatNoCheatPlus](Known-Issues#spout-and-compatnocheatplus)
+ * [Passable check](Known-Issues#passable-check)
+* [Other](Known-Issues#other)
+ * [Special (cheat) Client-Mods](Known-Issues#special-cheat-client-mods)
+ * [Minecraft Chat Apps](Known-Issues#minecraft-chat-apps)
 
 ## General Issues
 Issues that are only related to NCP and occur in vanilla Minecraft.
