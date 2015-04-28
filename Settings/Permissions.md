@@ -1,5 +1,3 @@
-[DBO]
-
 # Shortcuts
 `nocheatplus.shortcut.info` Gives permissions to  
 `nocheatplus.shortcut.monitor` Gives permissions for  
