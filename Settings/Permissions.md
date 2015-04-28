@@ -58,7 +58,7 @@ With those permissions you can decide which mods should not be disabled on login
 `nocheatplus.mods.rei.radar.slime` Enables the radar for slimes.  
 `nocheatplus.mods.rei.radar.squid` Enables the squid radar.  
 
-[Smart Moving]
+## [Smart Moving]
 `nocheatplus.mods.smartmoving` Enables all smart movement featuers.  
 `nocheatplus.mods.smartmoving.climbing` Enables climbing.  
 `nocheatplus.mods.smartmoving.crawling` Enables crawling.  
@@ -67,13 +67,13 @@ With those permissions you can decide which mods should not be disabled on login
 `nocheatplus.mods.smartmoving.sliding` Enables sliding.  
 `nocheatplus.mods.smartmoving.swimming` Enables special swimming.  
 
-[Zombe's modpack]
+## [Zombe's modpack]
 `nocheatplus.mods.zombe` Enables all featuers of the zombe mod.  
 `nocheatplus.mods.zombe.cheat` Enables the cheating parts.  
 `nocheatplus.mods.zombe.fly` Enables flying.  
 `nocheatplus.mods.zombe.noclip` Enables nocliping.  
 
-[JourneyMap]
+## [JourneyMap]
 `nocheatplus.mods.journey` Enables all Journey map featuers.  
 `nocheatplus.mods.journey.radar` Enables the radar.  
 `nocheatplus.mods.journey.cave` Enables the cave redering.  
