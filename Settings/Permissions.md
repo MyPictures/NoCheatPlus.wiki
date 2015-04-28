@@ -1,3 +1,13 @@
+**Table of context**
+* [Shortcuts](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#shortcuts)
+* [Checks](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#checks)
+ * [Blockbreak](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#blockbreak)
+ * [Bypass](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#bypass)
+* [Commands](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#commands)
+ * [Auxiliary commands](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#auxiliary-commands)
+* [Client modifications](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#client-modifications)
+* [Miscellaneous and parent permissions](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#miscellaneous-and-parent-permissions)
+
 # Shortcuts
 `nocheatplus.shortcut.info` Gives permissions to  
 `nocheatplus.shortcut.monitor` Gives permissions for  
@@ -29,7 +39,7 @@
 `nocheatplus.command.unexempt` Can unexempt a player from checks with _/ncp unexempt_  
 `nocheatplus.command.version` Can view the version information with _/ncp version_  
 
-## Auxiliary Commands
+## Auxiliary commands
 `nocheatplus.command.allowlogin` Can remove temporary kicked players with _/ncp allowlogin_  
 `nocheatplus.command.ban` Can ban players with _/ncp ban_  
 `nocheatplus.command.delay` Can delay command execution with _/ncp delay_  
