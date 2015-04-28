@@ -1,5 +1,5 @@
 **Table of context**
-* [Shortcuts](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#shortcuts)
+* [Shortcuts](Permissions#shortcuts)
 * [Checks](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#checks)
  * [Blockbreak](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#blockbreak)
  * [Bypass](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#bypass)
