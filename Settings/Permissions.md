@@ -38,7 +38,6 @@
 `nocheatplus.command.kicklist` Can view all players that have been temp-kicked with _/ncp kicklist_  
 `nocheatplus.command.tell` Can send private messages to players using _/ncp tell_  
 
-
 # Client modifications
 With those permissions you can decide which mods should not be disabled on login.
 
