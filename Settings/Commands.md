@@ -30,7 +30,7 @@ Those commands are mainly used by NoCheatPlut itself to execute strings or comma
 
 | Command                 | Explanation |
 | :---------------------- | :---------- |
-|/ncp ban [delay=(ticks)] (player) [reason]|Ban a player from your server (banned-players.txt).|
+|/ncp ban \[delay=(ticks)]\ (player) [reason]|Ban a player from your server (banned-players.txt).|
 |/ncp kick [delay=(ticks)] (player) [reason]|Kicks a player from your server|
 |/ncp unkick (player)|Allows you to remove a tempkick/tempban from a player. "*" is supported here.|
 |/ncp kicklist|Lists all players that have been tempkicked/tempbanned on your server by NoCheatPlus actions.|
