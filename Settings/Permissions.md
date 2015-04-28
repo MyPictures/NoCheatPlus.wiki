@@ -1,12 +1,12 @@
 **Table of context**
 * [Shortcuts](Permissions#shortcuts)
-* [Checks](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#checks)
- * [Blockbreak](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#blockbreak)
- * [Bypass](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#bypass)
-* [Commands](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#commands)
- * [Auxiliary commands](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#auxiliary-commands)
-* [Client modifications](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#client-modifications)
-* [Miscellaneous and parent permissions](https://github.com/MyPictures/NoCheatPlus/wiki/Permissions#miscellaneous-and-parent-permissions)
+* [Checks](Permissions#checks)
+ * [Blockbreak](Permissions#blockbreak)
+ * [Bypass](Permissions#bypass)
+* [Commands](Permissions#commands)
+ * [Auxiliary commands](Permissions#auxiliary-commands)
+* [Client modifications](Permissions#client-modifications)
+* [Miscellaneous and parent permissions](Permissions#miscellaneous-and-parent-permissions)
 
 # Shortcuts
 `nocheatplus.shortcut.info` Gives permissions to  
