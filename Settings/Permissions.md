@@ -1,8 +1,8 @@
 # Shortcuts
-`nocheatplus.shortcut.info` Gives permissions to
-`nocheatplus.shortcut.monitor` Gives permissions for 
-`nocheatplus.shortcut.safeadmin` Gives permissions to
-`nocheatplus.shortcut.bypass` Gives permissions to bypass all checks.
+`nocheatplus.shortcut.info` Gives permissions to  
+`nocheatplus.shortcut.monitor` Gives permissions for  
+`nocheatplus.shortcut.safeadmin` Gives permissions to  
+`nocheatplus.shortcut.bypass` Gives permissions to bypass all checks.  
 
 # Checks
 `nocheatplus.checks` Will be exempted from all checks  
@@ -43,40 +43,40 @@
 With those permissions you can decide which mods should not be disabled on login.
 
 ## [CJB Mods]
-`nocheatplus.mods.cjb` Allows all CJB mod features
-`nocheatplus.mods.cjb.fly` Allows to use the fly mod
-`nocheatplus.mods.cjb.radar` Allows to use the radar/minimap
-`nocheatplus.mods.cjb.xray` Allows to xray
+`nocheatplus.mods.cjb` Allows all CJB mod features.  
+`nocheatplus.mods.cjb.fly` Allows to use the fly mod.  
+`nocheatplus.mods.cjb.radar` Allows to use the radar/minimap.  
+`nocheatplus.mods.cjb.xray` Allows to xray.  
 
 ## [Rei's Minimap]
-`nocheatplus.mods.rei.cave` Enables cave rendering
-`nocheatplus.mods.rei.radar` Enables all radar features
-`nocheatplus.mods.rei.radar.animal` Enables the animal radar
-`nocheatplus.mods.rei.radar.player` Enables the player radar
-`nocheatplus.mods.rei.radar.mob` Enables the mob radar
-`nocheatplus.mods.rei.radar.other` Enables radar for "other" entities
-`nocheatplus.mods.rei.radar.slime` Enables the radar for slimes
-`nocheatplus.mods.rei.radar.squid` Enables the squid radar
+`nocheatplus.mods.rei.cave` Enables cave rendering.  
+`nocheatplus.mods.rei.radar` Enables all radar features.  
+`nocheatplus.mods.rei.radar.animal` Enables the animal radar.  
+`nocheatplus.mods.rei.radar.player` Enables the player radar.  
+`nocheatplus.mods.rei.radar.mob` Enables the mob radar.  
+`nocheatplus.mods.rei.radar.other` Enables radar for "other" entities.  
+`nocheatplus.mods.rei.radar.slime` Enables the radar for slimes.  
+`nocheatplus.mods.rei.radar.squid` Enables the squid radar.  
 
 [Smart Moving]
-`nocheatplus.mods.smartmoving` Enables all smart movement featuers
-`nocheatplus.mods.smartmoving.climbing` Enables climbing
-`nocheatplus.mods.smartmoving.crawling` Enables crawling
-`nocheatplus.mods.smartmoving.flying` Enables flying
-`nocheatplus.mods.smartmoving.jumping` Enables jumping
-`nocheatplus.mods.smartmoving.sliding` Enables sliding
-`nocheatplus.mods.smartmoving.swimming` Enables special swimming
+`nocheatplus.mods.smartmoving` Enables all smart movement featuers.  
+`nocheatplus.mods.smartmoving.climbing` Enables climbing.  
+`nocheatplus.mods.smartmoving.crawling` Enables crawling.  
+`nocheatplus.mods.smartmoving.flying` Enables flying.  
+`nocheatplus.mods.smartmoving.jumping` Enables jumping.  
+`nocheatplus.mods.smartmoving.sliding` Enables sliding.  
+`nocheatplus.mods.smartmoving.swimming` Enables special swimming.  
 
 [Zombe's modpack]
-`nocheatplus.mods.zombe` Enables all featuers of the zombe mod
-`nocheatplus.mods.zombe.cheat` Enables the cheating parts
-`nocheatplus.mods.zombe.fly` Enables flying
-`nocheatplus.mods.zombe.noclip` Enables nocliping
+`nocheatplus.mods.zombe` Enables all featuers of the zombe mod.  
+`nocheatplus.mods.zombe.cheat` Enables the cheating parts.  
+`nocheatplus.mods.zombe.fly` Enables flying.  
+`nocheatplus.mods.zombe.noclip` Enables nocliping.  
 
 [JourneyMap]
-`nocheatplus.mods.journey` Enables all Journey map featuers
-`nocheatplus.mods.journey.radar` Enables the radar
-`nocheatplus.mods.journey.cave` Enables the cave redering
+`nocheatplus.mods.journey` Enables all Journey map featuers.  
+`nocheatplus.mods.journey.radar` Enables the radar.  
+`nocheatplus.mods.journey.cave` Enables the cave redering.  
 
 (I think one is missing here hmm...)
 
