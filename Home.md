@@ -16,5 +16,3 @@ To get started follow those instructions: [Getting Started](Getting-Started)
 
 
 ![PDF](wiki/Resources/Icons/PDF.gif) [Ticket Management](wiki/Resources/TicketManagement.pdf)
-
-# PLEASE NOTE THAT THIS WIKI IS UNDER CONSTRUCTION STILL SO SOME INFOS MIGHT BE INVALID/INCOMPLETE!
