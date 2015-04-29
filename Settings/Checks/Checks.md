@@ -1,5 +1,3 @@
-# Checks
-
 | [Blockbreak]                            | [Blockinteract]                         | [Blockplace]                          | [Chat]                                | [Combined]                                |
 |-----------------------------------------|-----------------------------------------|---------------------------------------|---------------------------------------|-------------------------------------------|
 | [[Direction|[Blockbreak]-Direction]]    | [[Direction|[Blockinteract]-Direction]] | [[Against|[Blockplace]-Against]]      | [[Captcha|[Chat]-Captcha]]            | [[Bedleave|[Combined]-Bedleave]]          |
