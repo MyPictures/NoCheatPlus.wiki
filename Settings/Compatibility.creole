@@ -1,16 +1,15 @@
-=Compatibility=
 This section of the configuration file provides you with additional settings to improve overall compatibility stuff.
 |managelisteners||
 |bukkitapionly|Setting this to true will force NoCheatPlus to only run with the BukkitAPI instead of also using internals.|
 
-==Blocks==
+=Blocks=
 |ignorepassable|The Passable check will ignore every block you put on this list and allow to noclip thought it.|
 |allowinstabreak|The Fastbreak check will ignore every block you put on this list which means that players can mine them faster then possible.|
 
 **Notes**
 * For ignorepassable and allowinstabreak you need to use the proper Material name from here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
-===Overrideflags===
+==Overrideflags==
 This section allows you to tell NCP how to interpret blocks, concerning shape, if you can walk on them, walk through them and the like. The section represents a mapping from blocks to "flags". Blocks can be input by id (if it doesn't recognize numbers, use strings, e.g. "49" instead of 49) or by the Bukkit name (TODO: java doc link to bukkit + maybe latest spigot?).
 
 Typical settings would be:\\
