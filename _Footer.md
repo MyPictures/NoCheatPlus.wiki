@@ -1,1 +1,1 @@
-[Home](#Home)
+[Home](Home) | [Permission](Permissions) | [Commands](Commands) | [Backgrounds](Backgrounds)
