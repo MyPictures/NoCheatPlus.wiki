@@ -1,6 +1,7 @@
 Config path: `checks.moving.passable`  
 Permission (bypass): `nocheatplus.checks.moving.passable`  
 Exemption: `MOVING_PASSABLE`  
+Better with: `[Combined] Enderpearl`
 
 Passable prevents moving into or inside of blocks (noclip).
 
