@@ -8,6 +8,6 @@ This check forces your players to interact with the block first before they can 
 | :----- | :--------- |
 | level  | Accumulated value after which to trigger a violation. |
 
-**Relations**  
+**Referneces**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
