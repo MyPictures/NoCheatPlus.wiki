@@ -13,8 +13,8 @@ This check aim to prevent command spamming (player chat only).
 | shortterm _level_ | Level for which to generate an exception. |
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * Text
 * Captcha
 * Long-term and Short-term

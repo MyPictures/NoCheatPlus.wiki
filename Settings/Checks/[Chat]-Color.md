@@ -6,5 +6,5 @@ Color is an obsolete check that was designed to stop players from using color in
 
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

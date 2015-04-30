@@ -12,5 +12,5 @@ Fastplace will prevent players from placing blocks too quickly by checking the i
 
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

@@ -66,7 +66,7 @@ This section allows to alter message-specific weights.
 | similarity _active_ |  |
 
 **References**   
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * Captcha
 * Long-term and Short-term

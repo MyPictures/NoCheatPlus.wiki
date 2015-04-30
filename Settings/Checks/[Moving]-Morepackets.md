@@ -17,6 +17,6 @@ The Morepackets check is complementary to the "runfly" check. While the "runfly"
 * A normal value is 20 steps per second.
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * [Moving] Survivalfly

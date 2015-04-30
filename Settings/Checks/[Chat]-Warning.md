@@ -18,6 +18,6 @@ Allows you to warn the player of the chat.text and chat.commands weight levels, 
 * [Chat] Commands
 
 **References**
-* Active
+* [Active](Global#Active)
 * [Chat] Text
 * [Chat] Commands

@@ -12,5 +12,5 @@ This check makes sure that there has been a bed near the player if he/she tries 
 * [Moving] SurvivalFly
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

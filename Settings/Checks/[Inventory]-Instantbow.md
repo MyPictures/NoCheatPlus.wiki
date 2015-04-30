@@ -10,5 +10,5 @@ This check will make sure that your players use the proper fire speed to shoot a
 | delay               | |
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

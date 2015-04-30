@@ -5,5 +5,5 @@ Exemption: `BLOCKPLACE_REACH`
 Here reach checks that the distance from player to the block they tried to place on was legal.
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

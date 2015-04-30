@@ -8,5 +8,5 @@ This check was designed to prevent hackers from hitting themselves, abusing that
 * Leaving selfhit enabled wont conflict with Mojangs or Spigots fix on this exploit
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

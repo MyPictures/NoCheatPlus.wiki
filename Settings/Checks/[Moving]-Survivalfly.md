@@ -19,7 +19,7 @@ SurvivalFly aims to control pretty much everything related to moving such as fly
 * Hover is a sub-check of SurvivalFly which prevents players from hovering around in mid-air.
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * [Moving] Nofall
 * [Moving] Creativefly

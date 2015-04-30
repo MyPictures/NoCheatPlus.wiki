@@ -5,5 +5,5 @@ Exemption: `BLOCKPLACE_DIRECTION`
 The Direction check demands players to look where they place blocks.
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

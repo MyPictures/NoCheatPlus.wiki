@@ -11,6 +11,6 @@ Minecraft doesn't restrict the amount of hits a player can do in each second so 
 | shortterm _limit_   | |
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * Long-term and Short-term

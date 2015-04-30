@@ -19,7 +19,7 @@ This is a sub check of survivalfly, it makes sure that the player gets the damag
 
 
 **References**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * [Moving] Survivalfly
 * [Fight] Criticals

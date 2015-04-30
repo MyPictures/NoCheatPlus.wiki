@@ -16,5 +16,5 @@ Relog prevents players from re-logging too fast.
 * Warning message supports [color codes](http://minecraft.gamepedia.com/Formatting_codes)
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

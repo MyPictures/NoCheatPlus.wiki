@@ -14,6 +14,6 @@ Yawrate will prevent players from attacking for a configurable penalty value (in
 | improbable         | Yawrate will integrate with improbable check if this is set to true. |
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
 * [Combined] Improbable

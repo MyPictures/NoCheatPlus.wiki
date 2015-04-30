@@ -6,5 +6,5 @@ This check ensures that players spend a minimum amount of time per written line,
 
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)

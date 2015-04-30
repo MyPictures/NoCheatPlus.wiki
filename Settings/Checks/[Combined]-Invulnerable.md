@@ -11,5 +11,5 @@ Exemption: `COMBINED_INVULNERABLE`
 | modifiers _all_         | |
 
 **References**
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
