@@ -19,5 +19,5 @@ Allows you to warn the player of the chat.text and chat.commands weight levels, 
 
 **Related**
 * [Active](Global#Active)
-* [Chat] Text
-* [Chat] Commands
+* [[Chat] Text](%5BChat%5D-Text)
+* [[Chat] Commands](%5BChat%5D-Commands)
