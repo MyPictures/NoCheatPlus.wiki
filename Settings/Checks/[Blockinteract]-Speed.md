@@ -13,6 +13,6 @@ The speed check limits the amount of interactions a player can do within a given
 * Be aware that its possible to do 20-30 interactions in 2 seconds even without a modified client
 * Trying to constantly break grass in a protected area (WorldGuard) can create about 35-45 interactions in 2 seconds.
 
-**Reference**
+**References**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
