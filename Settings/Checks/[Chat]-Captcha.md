@@ -1,7 +1,7 @@
 Config path: `checks.chat.captcha`  
 Permission (bypass): `nocheatplus.checks.chat.captcha`  
 Exemption: `CHAT_CAPTCHA`  
-Needs: `CHAT_COMMANDS` or `CHAT_TEXT`
+Needs: `[Chat] Commands` or `[Chat] Text`
 
 The captcha feature can be used together with our text or commands spam check to ask players that fail one/both of those a randomly generated captcha, which needs to be answered in order to continue.
 
