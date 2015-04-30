@@ -68,5 +68,5 @@ This section allows to alter message-specific weights.
 **Related**   
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Captcha
-* Long-term and Short-term
+* [[Chat] Captcha](%5BChat%5D-Captcha)
+* [Long-term and Short-term](Backgrounds#long-term-and-short-term)
