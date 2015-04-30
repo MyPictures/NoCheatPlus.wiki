@@ -16,4 +16,4 @@ This check limits the flying speed for players that are playing in creative and 
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* [Moving] Survivalfly
+* [[Moving] Survivalfly](%5BMoving%5D-Survivalfly)
