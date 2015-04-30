@@ -11,5 +11,5 @@ The Improbable check combines a couple of fight checks to ensure a more precise 
 **Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* [Fight] Reach
-* [Fight] Speed
+* [[Fight] Reach](%5BFight%5D-Reach)
+* [[Fight] Speed](%5BFight%5D-Speed)
