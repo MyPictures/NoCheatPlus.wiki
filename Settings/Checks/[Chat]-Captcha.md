@@ -18,6 +18,6 @@ The captcha feature can be used together with our text or commands spam check to
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Chat: Text
-* Chat: Commands
+* [[Chat] Text](%5BChat%5D-Text)
+* [[Chat] Commands](%5BChat%5D-Commands)
 * [Formatting codes](http://minecraft.gamepedia.com/Formatting_codes)
