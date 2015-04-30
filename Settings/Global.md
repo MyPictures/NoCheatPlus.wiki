@@ -37,5 +37,5 @@ Once a violation level reaches a **vl>X** limit all actions before that limit wi
 * The ":delay:repeat" part can be omitted from the "log" and "cmd" actions
 
 **References**  
-[Strings](Strings)  
-[Violations](Backgrounds#violations)
+* [Strings](Strings)
+* [Violations](Backgrounds#violations)
