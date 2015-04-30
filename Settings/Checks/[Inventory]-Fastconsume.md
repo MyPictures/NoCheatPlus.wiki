@@ -17,4 +17,4 @@ Fastconsume replaces the former Instanteat check and extends it by forcing vanil
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* [Inventory] Instanteat
+* [[Inventory] Instanteat](%5BInventory%5D-Instanteat)
