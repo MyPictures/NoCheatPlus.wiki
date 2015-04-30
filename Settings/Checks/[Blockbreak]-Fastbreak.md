@@ -19,4 +19,4 @@ Fastbreak forces players to break blocks with realistic speed when being in surv
 **References**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* [Blockbreak] Frequency
+* [[Blockbreak] Frequency](%5BBlockbreak%5D-Frequency)
