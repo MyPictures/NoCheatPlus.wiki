@@ -21,5 +21,5 @@ SurvivalFly aims to control pretty much everything related to moving such as fly
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* [Moving] Nofall
-* [Moving] Creativefly
+* [[Moving] Nofall](%5BMoving%5D-Nofall)
+* [[Moving] Creativefly](%5BMoving%5D-Creativefly)
