@@ -1,1 +1,1 @@
-©MyPictures
+[Home](#Home)
