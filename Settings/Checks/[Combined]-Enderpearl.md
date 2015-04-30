@@ -11,4 +11,4 @@ This check aims to prevent no-clipping by abusing the teleportation of ender pea
 **Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Passable
+* [[Moving] Passable](%5BMoving%5D-Passable)
