@@ -18,4 +18,4 @@ To prevent chest stealer's or auto armor hacks we simple limit the click speed a
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Long-term and Short-term
+* [Long-term and Short-term](Backgrounds#long-term-and-short-term)
