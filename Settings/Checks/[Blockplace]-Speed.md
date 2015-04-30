@@ -11,6 +11,6 @@ Prevents players from throwing projectiles (experience bottles, eggs, monster eg
 **Notes**
 * We set the default value to something lower then 150 ms in order to smooth out false positives that occur with latency
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

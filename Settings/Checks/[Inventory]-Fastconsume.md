@@ -14,7 +14,7 @@ Fastconsume replaces the former Instanteat check and extends it by forcing vanil
 * NoCheatPlus will automatically fallback to "Instanteat" if your server does not support the consume event which fastconsume needs to work.
 * Setting duration higher will require players more time to consume the item while setting it lower allows them to consume it quicker
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * [Inventory] Instanteat

@@ -18,7 +18,7 @@ This is a sub check of survivalfly, it makes sure that the player gets the damag
 * In Minecraft its possible to fake small amounts of fall damage to get fake critical hits on creatures/players. For that reason we highly recommend to let anticriticals to true unless you have no choice.
 
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * [Moving] Survivalfly

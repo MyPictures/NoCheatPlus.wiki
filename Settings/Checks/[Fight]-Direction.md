@@ -12,6 +12,6 @@ This check forces players to look (eye location) at creatures/players they want 
 **Notes**  
 * Disabling this would allow players to fight entities while having their back turned on them.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

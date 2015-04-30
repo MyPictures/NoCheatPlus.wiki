@@ -16,7 +16,7 @@ Fastbreak forces players to break blocks with realistic speed when being in surv
 * Fastbreak combines with the frequency check: the latter will hard-limit the number of blocks regardless of type, which is important if the fastbreak check allows "instant" breaking.
 * Do not set intervalsurvival to something higher then 100% or all block breaking is likely to become violations.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * [[Blockbreak] Frequency](%5BBlockbreak%5D-Frequency)

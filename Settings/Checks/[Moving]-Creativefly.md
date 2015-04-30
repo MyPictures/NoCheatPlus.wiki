@@ -13,7 +13,7 @@ This check limits the flying speed for players that are playing in creative and 
 | maxheight           | This is a height limit which is counted from above the worlds maximum height (usually resulting in 256 + maxheight). |
 | verticalspeed       | Modifier for the maximally allowed vertical speed. 100 means "normal" creative mode speed. 200 would be twice the speed. |
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * [Moving] Survivalfly

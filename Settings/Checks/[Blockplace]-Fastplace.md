@@ -11,6 +11,6 @@ Fastplace will prevent players from placing blocks too quickly by checking the i
 | shortterm _limit_  | Set the maximal amount of blocks that a player is allowed to place in short term. |
 
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)

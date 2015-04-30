@@ -9,6 +9,6 @@ This check will make sure that your players use the proper fire speed to shoot a
 | strict              | If set to true, this monitors time from pulling to firing. If set to false, this only regards the time between shots - use for problems with lag/latency, at the cost of allowing one instant shot. |
 | delay               | |
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

@@ -15,6 +15,6 @@ Players may slightly increase the distance at which they can attack enemy creatu
 **Notes**
 * Because of lag the reach distance isn't a fixed value and may increase/decrease, reach is for that reason designed to be dynamic and adapt to server lag if needed.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

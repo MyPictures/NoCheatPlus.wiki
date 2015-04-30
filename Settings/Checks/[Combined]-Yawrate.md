@@ -13,7 +13,7 @@ Yawrate will prevent players from attacking for a configurable penalty value (in
 | penalty _minimum_  | Set maximum amount of attacking penalty in milliseconds for every violation of Yawrate. |
 | improbable         | Yawrate will integrate with improbable check if this is set to true. |
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * [Combined] Improbable

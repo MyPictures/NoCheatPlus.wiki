@@ -7,7 +7,7 @@ Visible uses a simplified method of ray-tracing to prevent players from interact
 **Notes**
 * This check does not cover interaction with entities such as item frames, paintings, mobs in general.
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * Ray tracing

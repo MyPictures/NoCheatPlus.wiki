@@ -36,6 +36,6 @@ Once a violation level reaches a **vl>X** limit all actions before that limit wi
 * Always make sure to **cancel** first before you do something else (for example kick) to avoid exploits with checks not canceling properly
 * The ":delay:repeat" part can be omitted from the "log" and "cmd" actions
 
-**References**  
+**Related**  
 * [Strings](Strings)
 * [Violations](Backgrounds#violations)

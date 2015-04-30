@@ -10,6 +10,6 @@ Exemption: `COMBINED_INVULNERABLE`
 | ignore                  | |
 | modifiers _all_         | |
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)

@@ -13,6 +13,6 @@ This check limits the amount of players that can join in a short time.
 | kickmessage        | This message will be shown to those players that get kicked because too many other players logged in at the same time. |
 
 
-**References**   
+**Related**   
 * [Active](Global#Active)
 * [Actions](Global#Actions)

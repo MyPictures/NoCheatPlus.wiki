@@ -5,6 +5,6 @@ Exemption: `BLOCKPLACE_AUTOSIGN`
 This check ensures that players spend a minimum amount of time per written line, after having placed a sign.
 
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)

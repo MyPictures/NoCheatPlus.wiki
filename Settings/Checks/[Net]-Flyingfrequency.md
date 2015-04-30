@@ -11,6 +11,6 @@ This check hooks into ProcolLib to prevent players from spamming packets in orde
 | maxpackets          | |
 | cancelredundant     | |
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

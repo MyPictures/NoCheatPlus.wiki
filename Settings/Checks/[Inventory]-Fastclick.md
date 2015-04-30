@@ -15,7 +15,7 @@ To prevent chest stealer's or auto armor hacks we simple limit the click speed a
 * If you run Minecraft 1.4.x and older then set tweaks1_5 to false!
 * This check will also prevent mods such as InvTweaks and similar ones from working right (because they give advantage compared to vanilla players), if you want your players to be able to use those mods then disable this check or give them the right exempt permission.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * Long-term and Short-term

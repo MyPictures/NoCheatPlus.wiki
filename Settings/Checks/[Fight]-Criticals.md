@@ -12,6 +12,6 @@ This check prevents players from doing more damage to players and creatures by f
 **Notes**
 * In MC you need to hit someone while falling to get a critical hit.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

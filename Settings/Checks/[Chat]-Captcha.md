@@ -15,7 +15,7 @@ The captcha feature can be used together with our text or commands spam check to
 **Dependency**
 * [CHAT] Commands or [CHAT] Text
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * Chat: Text

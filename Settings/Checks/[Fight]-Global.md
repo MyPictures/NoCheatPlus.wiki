@@ -11,6 +11,6 @@ This page lists miscellaneous config options regarding fighting.
 * canceldead is performing 100% silent without generation violations
 * toolchangepenalty was a quick idea to limit AutoTool hack
 
-**Reference**
+**Related**
 * Violations
 * [Combined] Yawrate

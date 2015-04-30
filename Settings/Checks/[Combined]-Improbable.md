@@ -8,7 +8,7 @@ The Improbable check combines a couple of fight checks to ensure a more precise 
 | :--------------    | :---------- |
 | level              | The required level before Improbable takes actions against those kind of hacks. |
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * [Fight] Reach

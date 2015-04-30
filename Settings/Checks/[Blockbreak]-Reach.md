@@ -4,6 +4,6 @@ Exemption: `BLOCKBREAK_REACH`
 
 Players may slightly increase the distance at which they can break blocks. This check will try to identify that by comparing player and block location.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

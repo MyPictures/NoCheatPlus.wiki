@@ -14,6 +14,6 @@ This check prevents players from generating healthy faster then possible.
 * Fastheal has a buffer to prevent false positives by smoothing out lag spikes
 * You want to only adjust the interval if your server heals your players faster/slower for some reason (mods?)
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

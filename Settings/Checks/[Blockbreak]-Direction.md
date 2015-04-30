@@ -4,6 +4,6 @@ Exemption: `BLOCKBREAK_DIRECTION`
 
 The Direction check forces players to look (eye location) at the block they want to break.
 
-**References**  
+**Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)

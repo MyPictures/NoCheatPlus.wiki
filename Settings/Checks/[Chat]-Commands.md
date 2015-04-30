@@ -12,7 +12,7 @@ This check aim to prevent command spamming (player chat only).
 | shortterm _ticks_ | Number of server ticks to count commands for shortterm checking. |
 | shortterm _level_ | Level for which to generate an exception. |
 
-**References**
+**Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
 * Text

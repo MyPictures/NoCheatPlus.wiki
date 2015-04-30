@@ -41,5 +41,5 @@ Those commands are mainly used by NoCheatPlut itself to execute strings or comma
 |/ncp tell \[delay=(ticks)] (player) (message)|Send a private message to a specified player.|
 |/ncp delay \[delay=(ticks)] (command)|Execute a command in delayed time.|
 
-**References**
+**Related**
 * Permissions
