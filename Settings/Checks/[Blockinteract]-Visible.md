@@ -10,4 +10,4 @@ Visible uses a simplified method of ray-tracing to prevent players from interact
 **Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Ray tracing
+* [Ray tracing](Backgrounds#ray-tracing)
