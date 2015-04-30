@@ -12,6 +12,8 @@ Some checks like BLOCKBREAK_FREQUENCY implement another checking interval (short
 
 Especially checks like FIGHT_SPEED profit from this since damage to a player/creature is hard to undo. So a cheater would get instantly stopped by the shortterm interval if he/she tried to hit a creature/player 30 times in 10 server ticks.
 
+### Ray tracing
+
 ### Violations
 To count cheat attempts we use "VL" which stands for violation level in NoCheatPlus and its used 
 by Actions and Strings to punish players based on their violation level.
