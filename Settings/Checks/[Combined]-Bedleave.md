@@ -8,9 +8,7 @@ This check makes sure that there has been a bed near the player if he/she tries 
 * Can be used for Invalid and slow (SurvivalFly bypass) movements
 * Exploit opens up the possibility to create a client sided god-mode (invincible player)
 
-**Supports**
-* [Moving] SurvivalFly
-
 **Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
+* [[Moving] SurvivalFly](%5BMoving%5D-Survivalfly)
