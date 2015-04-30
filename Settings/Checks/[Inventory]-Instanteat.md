@@ -11,4 +11,4 @@ This check was designed to prevent players from eating food faster then usually 
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* [Inventory] Fastconsume
+* [[Inventory] Fastconsume](%5BInventory%5D-Fastconsume)
