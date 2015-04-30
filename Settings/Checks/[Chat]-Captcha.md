@@ -1,6 +1,7 @@
 Config path: `checks.chat.captcha`  
 Permission (bypass): `nocheatplus.checks.chat.captcha`  
 Exemption: `CHAT_CAPTCHA`  
+Needs: `CHAT_COMMANDS` or `CHAT_TEXT`
 
 The captcha feature can be used together with our text or commands spam check to ask players that fail one/both of those a randomly generated captcha, which needs to be answered in order to continue.
 
@@ -13,7 +14,7 @@ The captcha feature can be used together with our text or commands spam check to
 | tries            | How many attempts will a player have to give the correct answer. A failed attempt will display the question again. Be generous here, as players may not be fast enough to read the question the first few times or be otherwise distracted. |
 
 **Dependency**
-* [CHAT] Commands or [CHAT] Text
+* 
 
 **Related**  
 * [Active](Global#Active)
