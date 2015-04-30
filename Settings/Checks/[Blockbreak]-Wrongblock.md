@@ -9,5 +9,5 @@ This check forces your players to interact with the block first before they can 
 | level  | Accumulated value after which to trigger a violation. |
 
 **Relations**  
-* Active
-* Actions
+* [Active](Global#Active)
+* [Actions](Global#Actions)
