@@ -13,4 +13,4 @@ Minecraft doesn't restrict the amount of hits a player can do in each second so 
 **Related**  
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Long-term and Short-term
+* [Long-term and Short-term](Backgrounds#long-term-and-short-term)
