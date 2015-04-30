@@ -15,6 +15,6 @@ This check aim to prevent command spamming (player chat only).
 **Related**
 * [Active](Global#Active)
 * [Actions](Global#Actions)
-* Text
-* Captcha
-* Long-term and Short-term
+* [[Chat] Text](%5BChat%5D-Text)
+* [[Chat] Captcha](%5BChat%5D-Captcha)
+* [Long-term and Short-term](Backgrounds#long-term-and-short-term)
