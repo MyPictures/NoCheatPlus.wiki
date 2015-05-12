@@ -42,4 +42,4 @@ Those commands are mainly used by NoCheatPlut itself to execute strings or comma
 |/ncp delay \[delay=(ticks)] (command)|Execute a command in delayed time.|
 
 **Related**
-* Permissions
+* [Permissions](Permissions)
