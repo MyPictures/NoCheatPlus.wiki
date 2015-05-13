@@ -99,8 +99,8 @@ With those permissions you can decide which mods should not be disabled on login
 
 **Related**
 * Client modifications
-* Checks
-* Commands
+* [Checks](Checks)
+* [Commands](Commands)
 
 [CJB Mods]:http://cjbmods.com/
 [Rei's Minimap]:http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1275219-jul-08-reis-minimap-v3-4_01
