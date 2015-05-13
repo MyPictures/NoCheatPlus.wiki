@@ -39,7 +39,7 @@ We don't encourage banning in general, because checks can have false positives a
 It has been removed for the time being. We might re-add it once we are in need of donations.
 
 **Related**  
-[Known Issues](Known-Issues).
+* [Known Issues](Known-Issues).
 
 [CompatNoCheatPlus]:http://dev.bukkit.org/bukkit-plugins/compatnocheatplus-cncp/
 [mcMMO]:http://dev.bukkit.org/bukkit-plugins/mcmmo/
