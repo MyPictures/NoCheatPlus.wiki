@@ -98,7 +98,7 @@ With those permissions you can decide which mods should not be disabled on login
 * By default NoCheatPlus assigns all permissions and gives full rights to players that have been `/op-ed` on your server. If you don't want to give OPs full access to all NoCheatPlus features then take a look in the configuration of your permissions plugin (Example with PermissionsEx: allowOps: false).
 
 **Related**
-* [Client-Modifications](Client-Modifications)
+* [Client Modifications](Client-Modifications)
 * [Checks](Checks)
 * [Commands](Commands)
 
