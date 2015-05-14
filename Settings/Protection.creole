@@ -23,4 +23,4 @@ Here you can hide your plugins from being sniffed out using some simple tricks.
 * Use the protection bypass permission if you want curtain players/groups to bypass your plugin protection.
 
 **References**\\
-Permissions
+* [[Permissions|Permissions]]
