@@ -27,6 +27,6 @@ by Actions and Strings to punish players based on their violation level.
 * Make use of **/ncp info <PLAYER>** to have a rough idea how many different checks the player triggers (also compare output for differing times).
 
 **Related**  
-Actions  
-Data Expiration  
-Strings  
+* Actions  
+* Data Expiration  
+* Strings  
