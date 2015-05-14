@@ -25,8 +25,3 @@ by Actions and Strings to punish players based on their violation level.
 * Violation levels that have been logged are different compared to those shown in the info or history command because the command ones only show the VLs that have been added
 * Many cheat clients are adapted to cause as small as possible levels, thus distinction of false positives and cheating becomes harder and harder.
 * Make use of **/ncp info <PLAYER>** to have a rough idea how many different checks the player triggers (also compare output for differing times).
-
-**Related**  
-* Actions  
-* Data Expiration  
-* Strings  
