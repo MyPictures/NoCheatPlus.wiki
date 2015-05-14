@@ -24,4 +24,4 @@ Here you can hide your plugins from being sniffed out using some simple tricks.
 
 **References**\\
 * [[Permissions|Permissions]] 
-* Client modifications
+* [[Client-Modifications|Client-Modifications]]
